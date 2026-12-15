@@ -1,6 +1,6 @@
 "use strict";
 
-const units = require("./units.js");
+const units = require("./units.json");
 const optionsNew = require("./options.json");
 const allItems = require("./specialItems.js").allItems;
 const magicalness = require("./magicalness.js").magicalness;
@@ -6387,12 +6387,21 @@ const CHARACTERS = "Characters";
 
 function transformArmyList(input, army) {
 
+    // console.log("===============================");
+    // console.log(JSON.stringify(input, null, 4));
+    // console.log("===============================");
+
     let r = {
         "units": [],
     };
 
     for (let unit in input.units) {
         let index = 0;
+        let id = determineUnitId(unit, army);
+        if(undefined === id) {
+            console.error(`Could not find ${unit} for army ${army} in the units file`);
+            process.exit(1);
+        }
         for (let entry of input.units[unit]) {
             r.units.push({
                 "name": unit,
@@ -6441,7 +6450,7 @@ function transformArmyList(input, army) {
                     continue;
                 }
 
-                // console.log(JSON.stringify(unitEntry, null, 4));
+                console.log(`Categorizing ${option} for unit entry: ${JSON.stringify(unitEntry, null, 4)}`);
                 // Categorize and optimize options
                 if (option === unitEntry.name) {
                     // console.log(`Recognized ${option} as model option for ${unitEntry.name}`);
@@ -6477,15 +6486,15 @@ function categorizeOption(unitEntry, option) {
     let optionLower = option.toLowerCase();
     // Try to find it in options first
     let type = "Other";
-    if (optionsNew.find(o => o.name.toLowerCase() === optionLower)) {
-        type = optionsNew.find(o => o.name.toLowerCase() === optionLower)?.type;
+    if (optionsNew.some(o => o.names.includes(option) || o.names.includes(optionLower))) {
+        type = optionsNew.find(o => o.names.includes(option) || o.names.includes(optionLower))?.type;
         // console.log(`Found out the type: ${type}`);
         // Skip all spells
         if (type === "Spell") {
             // console.log("Skipping because it is a spell");
             return;
         }
-    } else if (allItems.find(s => s.toLowerCase() === optionLower)) {
+    } else if (allItems.some(s => s.names.includes(optionLower) || s.names.includes(option))) {
         type = "Magic Items";
     }
     // console.log("Type is " + type);
@@ -6499,27 +6508,15 @@ function categorizeOption(unitEntry, option) {
 
 function determineCategory(unit, army) {
 
-    let unitEntry = units[army].find(u => u.name === unit.name);
+    let unitEntry = units[army].find(u => u.names.includes(unit.name));
     if (undefined === unitEntry) {
         // eslint-disable-next-line no-console
-        console.error(`Could not find unit entry for ${unit.name}`);
-        // console.error(JSON.stringify(input, null, 4));
+        console.error(`Could not find unit entry for ${unit.name} in army ${army}`);
+        // console.error(JSON.stringify(unit, null, 4));
     }
 
-    // Shadow Riders
-    if (unit.name === `Shadow Riders`) {
-        if (unit.options.some(o => o.name === "Light Lance and Repeater Crossbow")) {
-            return SPECIAL;
-        }
-    }
-    // Dancers of Yema
-    else if (unit.name === `Temple Militants`) {
-        if (unit.options.some(o => o.name === "Dancers of Yema")) {
-            return SPECIAL;
-        }
-    }
     // Raptor Pack
-    else if (unit.name === `Raptor Pack`) {
+    if (unit.name === `Raptor Pack`) {
         if (!unit.options.some(o => o.name === "Corrosive Spitter" || o.name === "Ambush")) {
             return CORE;
         }
@@ -6608,8 +6605,9 @@ function calculateModelCounts(list, army) {
             unitCount.characters++;
         } else {
             let c = unit.models || 1;
-            let unitEntry = units[army].find(u => u.name === unit.name);
+            let unitEntry = units[army].find(u => u.names.includes(unit.name));
             let height = unitEntry.height;
+            // TODO Add calculation for mounts on characters
             switch(height) {
                 case 0: 
                     modelCount.height0 = modelCount.height0 + c;
@@ -6671,6 +6669,11 @@ function calculateSylvanShooting(list) {
         
     }
     list.sylvanShooting = sylvanShooting;
+}
+
+function determineUnitId(translatedUnitName, army) {
+    console.log(`Determine Unit Id for: ${translatedUnitName} and ${army}`);
+    return units[army].find(u => u.names.includes(translatedUnitName));
 }
 
 

@@ -6,7 +6,7 @@ const fs = require("node:fs");
 const args = require('yargs').argv;
 const { arcCompAll, arcCompCommon, arcCompShared, allItems } = require("./specialItems");
 const options = require("./options");
-const units = require("./units");
+const units = require("./units.json");
 
 // Constants
 const DEFAULT_START_DATE = "2026-04-20";

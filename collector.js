@@ -19,7 +19,7 @@ const today = `${date.getFullYear()}-${(date.getMonth() + 1).toString().padStart
 let skippedGames = 0;
 
 // Part 1: Get all tournaments
-(async () => {
+void (async () => {
   try {
     let tournamentsData = [];
     let tournamentsResponse;
@@ -138,6 +138,7 @@ let skippedGames = 0;
  * #################################################################################################################
  */
 function transformReport(report, tournamentId) {
+  // console.log(JSON.stringify(report, null, 4));
   // console.log(Object.keys(report));
   // console.log(JSON.stringify(report.score, null, 4));
   let r = {};
@@ -238,14 +239,16 @@ function transformReport(report, tournamentId) {
     "secondaryPlayerTwo": setupMappings.secondary[secondaryPlayerTwoId]
   };
 
-  // console.log(report.players[0].report_list.exported_list);
+  
   if (report.players[0].report_list) {
+    console.log(report.players[0].exported_list);
     r.armyListOne = transformArmyList(report.players[0].report_list, r.armyOne);
   } else {
     // console.log(`${tournamentId}/${report.id_match} - has no report list for player one`);
   }
-  // console.log(report.players[1].report_list.exported_list);
+  
   if (report.players[1].report_list) {
+    console.log(report.players[1].exported_list);
     r.armyListTwo = transformArmyList(report.players[1].report_list, r.armyTwo);
   } else {
     // console.log(`${tournamentId}/${report.id_match} - has no report list for player two`);

@@ -1,608 +1,5244 @@
 [
-    { "id": "alchemy", "names": ["Alchemy"], "type": "Path" },
-    { "id": "cosmology", "names": ["Cosmology"], "type": "Path" },
-    { "id": "divination", "names": ["Divination"], "type": "Path" },
-    { "id": "druidism", "names": ["Druidism"], "type": "Path" },
-    { "id": "evocation", "names": ["Evocation"], "type": "Path" },
-    { "id": "occultism", "names": ["Occultism"], "type": "Path" },
-    { "id": "pyromancy", "names": ["Pyromancy"], "type": "Path" },
-    { "id": "shamanism", "names": ["Shamanism"], "type": "Path" },
-    { "id": "thaumaturgy", "names": ["Thaumaturgy"], "type": "Path" },
-    { "id": "witchcraft", "names": ["Witchcraft"], "type": "Path" },
-    { "id": "wizardApprentice", "names": ["Wizard Apprentice"], "type": "Wizard Level" },
-    { "id": "wizardAdept", "names": ["Wizard Adept"], "type": "Wizard Level" },
-    { "id": "wizardConclave", "names": ["Wizard Conclave"], "type": "Wizard Level" },
-    { "id": "wizardMaster", "names": ["Wizard Master"], "type": "Wizard Level" },
-    { "id": "alchemySpellOne", "names": ["Living Steel"], "type": "Spell" },
-    { "id": "alchemySpellTwo", "names": ["Corruption of Tin"], "type": "Spell" },
-    { "id": "alchemySpellThree", "names": ["Chalice of Gold"], "type": "Spell" },
-    { "id": "alchemySpellFour", "names": ["Silver Spike"], "type": "Spell" },
-    { "id": "alchemySpellFive", "names": ["Word of Iron"], "type": "Spell" },
-    { "id": "alchemySpellSix", "names": ["Quicksilver Lash"], "type": "Spell" },
-    { "id": "cosmologySpellOne", "names": ["Altered Sight"], "type": "Spell" },
-    { "id": "cosmologySpellTwo", "names": ["Truth of Time"], "type": "Spell" },
-    { "id": "cosmologySpellThree", "names": ["Weal and Woe"], "type": "Spell" },
-    { "id": "cosmologySpellFour", "names": ["Ice and Fire"], "type": "Spell" },
-    { "id": "cosmologySpellFive", "names": ["Cosmic Scales"], "type": "Spell" },
-    { "id": "cosmologySpellSix", "names": ["Thunder and Lightning"], "type": "Spell" },
-    { "id": "divinationSpellOne", "names": ["Foresight"], "type": "Spell" },
-    { "id": "divinationSpellTwo", "names": ["Immortal’s Bane"], "type": "Spell" },
-    { "id": "divinationSpellThree", "names": ["The Stars Align"], "type": "Spell" },
-    { "id": "divinationSpellFour", "names": ["Fate’s Judgement"], "type": "Spell" },
-    { "id": "divinationSpellFive", "names": ["Augury of Triumph"], "type": "Spell" },
-    { "id": "divinationSpellSix", "names": ["Inescapable Doom"], "type": "Spell" },
-    { "id": "druidismSpellOne", "names": ["Fountain of Youth"], "type": "Spell" },
-    { "id": "druidismSpellTwo", "names": ["Entwining Roots"], "type": "Spell" },
-    { "id": "druidismSpellThree", "names": ["Veil of Mist"], "type": "Spell" },
-    { "id": "druidismSpellFour", "names": ["Shield of Thorns"], "type": "Spell" },
-    { "id": "druidismSpellFive", "names": ["Stone Skin"], "type": "Spell" },
-    { "id": "druidismSpellSix", "names": ["Mud Slide"], "type": "Spell" },
-    { "id": "evocationSpellOne", "names": ["Whispers of the Veil"], "type": "Spell" },
-    { "id": "evocationSpellTwo", "names": ["Danse Macabre"], "type": "Spell" },
-    { "id": "evocationSpellThree", "names": ["Chorus of the Damned"], "type": "Spell" },
-    { "id": "evocationSpellFour", "names": ["Touch of the Reaper"], "type": "Spell" },
-    { "id": "evocationSpellFive", "names": ["Spectral Blades"], "type": "Spell" },
-    { "id": "evocationSpellSix", "names": ["Soul Blight"], "type": "Spell" },
-    { "id": "occultismSpellOne", "names": ["The Devouring Dark"], "type": "Spell" },
-    { "id": "occultismSpellTwo", "names": ["Blood Curse"], "type": "Spell" },
-    { "id": "occultismSpellThree", "names": ["Hand of Glory"], "type": "Spell" },
-    { "id": "occultismSpellFour", "names": ["Pentagram of Pain"], "type": "Spell" },
-    { "id": "occultismSpellFive", "names": ["Umbral Majesty"], "type": "Spell" },
-    { "id": "occultismSpellSix", "names": ["The Grave Calls"], "type": "Spell" },
-    { "id": "pyromancySpellOne", "names": ["Fireball"], "type": "Spell" },
-    { "id": "pyromancySpellTwo", "names": ["Flaming Swords"], "type": "Spell" },
-    { "id": "pyromancySpellThree", "names": ["Dragon’s Roar"], "type": "Spell" },
-    { "id": "pyromancySpellFour", "names": ["Pyroclastic Flow"], "type": "Spell" },
-    { "id": "pyromancySpellFive", "names": ["Pillars of Fire"], "type": "Spell" },
-    { "id": "pyromancySpellSix", "names": ["Tidal Flame"], "type": "Spell" },
-    { "id": "shamanismSpellOne", "names": ["Swarm of Insects"], "type": "Spell" },
-    { "id": "shamanismSpellTwo", "names": ["Savage Fury"], "type": "Spell" },
-    { "id": "shamanismSpellThree", "names": ["Awaken the Beast"], "type": "Spell" },
-    { "id": "shamanismSpellFour", "names": ["Predator’s Instinct"], "type": "Spell" },
-    { "id": "shamanismSpellFive", "names": ["Wild Guardian"], "type": "Spell" },
-    { "id": "shamanismSpellSix", "names": ["Totemic Summon"], "type": "Spell" },
-    { "id": "thaumaturgySpellOne", "names": ["Smite the Unbeliever"], "type": "Spell" },
-    { "id": "thaumaturgySpellTwo", "names": ["Light of Faith"], "type": "Spell" },
-    { "id": "thaumaturgySpellThree", "names": ["Weight of Judgement"], "type": "Spell" },
-    { "id": "thaumaturgySpellFour", "names": ["Holy Affliction"], "type": "Spell" },
-    { "id": "thaumaturgySpellFive", "names": ["Wrath of God"], "type": "Spell" },
-    { "id": "thaumaturgySpellSix", "names": ["Rain of Fire"], "type": "Spell" },
-    { "id": "witchcraftSpellOne", "names": ["Mind Fog"], "type": "Spell" },
-    { "id": "witchcraftSpellTwo", "names": ["Mirror Image"], "type": "Spell" },
-    { "id": "witchcraftSpellThree", "names": ["Illusory Paths"], "type": "Spell" },
-    { "id": "witchcraftSpellFour", "names": ["Shrouded Steps"], "type": "Spell" },
-    { "id": "witchcraftSpellFive", "names": ["Clouded Sight"], "type": "Spell" },
-    { "id": "witchcraftSpellSix", "names": ["Cauldron’s Curse"], "type": "Spell" },
-    { "id": "spearOfInfinity", "names": ["Spear of Infinity"], "type": "Spell" },
-    { "id": "lifeFindsAWay", "names": ["Life Finds a Way"], "type": "Spell" },
-    { "id": "arise", "names": ["Arise!"], "type": "Spell" },
-    { "id": "hellfire", "names": ["Hellfire"], "type": "Spell" },
-    { "id": "favourOfMeladys", "names": ["Favour of Meladys"], "type": "Spell" },
-    { "id": "forestEmbrace", "names": ["Forest Embrace"], "type": "Spell" },
-    { "id": "childrenOfUmi", "names": ["Children of Umi"], "type": "Spell" },
-    { "id": "curseOfThePhantomQueen", "names": ["Curse of the Phantom Queen"], "type": "Spell" },
-    { "id": "greatWeapon", "names": ["Great Weapon"], "type": "Melee Weapons" },
-    { "id": "gwAndElvenFinesse", "names": ["Great Weapon and Elven Finesse"], "type": "Melee Weapons" },
-    { "id": "halberd", "names": ["Halberd"], "type": "Melee Weapons" },
-    { "id": "halberdAndShield", "names": ["Halberd and Shield"], "type": "Melee Weapons" },
-    { "id": "lance", "names": ["Lance"], "type": "Melee Weapons" },
-    { "id": "lanceAndShield", "names": ["Lance and Shield"], "type": "Melee Weapons" },
-    { "id": "lightLance", "names": ["Light Lance"], "type": "Melee Weapons" },
-    { "id": "pairedWeapons", "names": ["Paired Weapons"], "type": "Melee Weapons" },
-    { "id": "spear", "names": ["Spear"], "type": "Melee Weapons" },
-    { "id": "spearAndShield", "names": ["Spear and Shield"], "type": "Melee Weapons" },
-    { "id": "beastAxe", "names": ["Beast Axe"], "type": "Melee Weapons" },
-    { "id": "cavalryPick", "names": ["Cavalry Pick"], "type": "Melee Weapons" },
-    { "id": "infernalWeapon", "names": ["Infernal Weapon"], "type": "Melee Weapons" },
-    { "id": "bastardSword", "names": ["Bastard Sword"], "type": "Melee Weapons" },
-    { "id": "giantClub", "names": ["Giant Club"], "type": "Melee Weapons" },
-    { "id": "ironFist", "names": ["Iron Fist"], "type": "Melee Weapons" },
-    { "id": "poisonedSpearAndShield", "names": ["Poisoned Spear and Shield"], "type": "Melee Weapons" },
-    { "id": "toothAndClaw", "names": ["Tooth and Claw"], "type": "Melee Weapons" },
-    { "id": "sylvanBlades", "names": ["Sylvan Blades"], "type": "Melee Weapons" },
-    { "id": "gladiusAndWeaponMaster", "names": ["Gladius and Weapon Master"], "type": "Melee Weapons" },
-    { "id": "bow", "names": ["Bow"], "type": "Shooting Weapons" },
-    { "id": "crossbow", "names": ["Crossbow"], "type": "Shooting Weapons" },
-    { "id": "handgun", "names": ["Handgun"], "type": "Shooting Weapons" },
-    { "id": "longbow", "names": ["Longbow"], "type": "Shooting Weapons" },
-    { "id": "pistol", "names": ["Pistol"], "type": "Shooting Weapons" },
-    { "id": "throwingWeapons", "names": ["Throwing Weapons"], "type": "Shooting Weapons" },
-    { "id": "breathAttack", "names": ["Breath Attack"], "type": "Shooting Weapons" },
-    { "id": "darkFire", "names": ["Dark Fire"], "type": "Shooting Weapons" },
-    { "id": "repeaterCrossbow", "names": ["Repeater Crossbow"], "type": "Shooting Weapons" },
-    { "id": "repeaterHandbow", "names": ["Repeater Handbow"], "type": "Shooting Weapons" },
-    { "id": "repeaterHandbowAndPoisonAttacks", "names": ["Repeater Handbow and Poison Attacks (Shooting)"], "type": "Shooting Weapons" },
-    { "id": "forgeRepeater", "names": ["Forge Repeater"], "type": "Shooting Weapons" },
-    { "id": "guildCraftedHandgun", "names": ["Guild-Crafted Handgun"], "type": "Shooting Weapons" },
-    { "id": "wyrmslayerRocket", "names": ["Wyrm-Slayer Rocket"], "type": "Shooting Weapons" },
-    { "id": "crossbowAndGreatWeapon", "names": ["Crossbow and Great Weapon"], "type": "Shooting Weapons" },
-    { "id": "repeaterPistol", "names": ["Repeater Pistol"], "type": "Shooting Weapons" },
-    { "id": "repeaterGun", "names": ["Repeater Gun"], "type": "Shooting Weapons" },
-    { "id": "braceOfPistols", "names": ["Brace of Pistols"], "type": "Shooting Weapons" },
-    { "id": "braceOfPistolsAndFireOnImpact", "names": ["Brace of Pistols and Fire on Impact!"], "type": "Shooting Weapons" },
-    { "id": "longRifle", "names": ["Long Rifle"], "type": "Shooting Weapons" },
-    { "id": "blunderbuss", "names": ["Blunderbuss"], "type": "Shooting Weapons" },
-    { "id": "flintlockAxe", "names": ["Flintlock Axe"], "type": "Shooting Weapons" },
-    { "id": "pistolAndSpear", "names": ["Pistol and Spear"], "type": "Shooting Weapons" },
-    { "id": "ogreCrossbow", "names": ["Ogre Crossbow"], "type": "Shooting Weapons" },
-    { "id": "huntingSpear", "names": ["Hunting Spear"], "type": "Shooting Weapons" },
-    { "id": "braceOfOgrePistols", "names": ["Brace of Ogre Pistols"], "type": "Shooting Weapons" },
-    { "id": "poisonedJavelin", "names": ["Poisoned Javelin"], "type": "Shooting Weapons" },
-    { "id": "magneticShortBow", "names": ["Magnetic Short Bow"], "type": "Shooting Weapons" },
-    { "id": "blowPipe", "names": ["Blowpipe"], "type": "Shooting Weapons" },
-    { "id": "sylvanBow", "names": ["Sylvan Bow"], "type": "Shooting Weapons" },
-    { "id": "greatAspisBow", "names": ["Great Aspis Bow"], "type": "Shooting Weapons" },
-    { "id": "giantAspisBow", "names": ["Giant Aspis Bow"], "type": "Shooting Weapons" },
-    { "id": "aspisArrowsAndBow", "names": ["Aspis Arrows and Bow"], "type": "Shooting Weapons" },
-    { "id": "canisterLauncher", "names": ["Canister Launcher"], "type": "Shooting Weapons" },
-    { "id": "deepfireThrower", "names": ["Deepfire Thrower"], "type": "Shooting Weapons" },
-    { "id": "rotaryGun", "names": ["Rotary Gun"], "type": "Shooting Weapons" },
-    { "id": "jezail", "names": ["Jezail"], "type": "Shooting Weapons" },
-    { "id": "jezailAndShield", "names": ["Jezail and Shield"], "type": "Shooting Weapons" },
-    { "id": "skinningLash", "names": ["Skinning Lash"], "type": "Shooting Weapons" },
-    { "id": "dwarfBallista", "names": ["Dwarf Ballista"], "type": "Artillery Weapons" },
-    { "id": "dwarfCatapult", "names": ["Dwarf Catapult"], "type": "Artillery Weapons" },
-    { "id": "dwarfCannon", "names": ["Dwarf Cannon"], "type": "Artillery Weapons" },
-    { "id": "flameCannon", "names": ["Flame Cannon"], "type": "Artillery Weapons" },
-    { "id": "organGun", "names": ["Organ Gun"], "type": "Artillery Weapons" },
-    { "id": "volleyGun", "names": ["Imperial Volley Gun"], "type": "Artillery Weapons" },
-    { "id": "imperialCannon", "names": ["Imperial Cannon"], "type": "Artillery Weapons" },
-    { "id": "imperialRocketeer", "names": ["Imperial Rocketeer"], "type": "Artillery Weapons" },
-    { "id": "mortar", "names": ["Imperial Mortar"], "type": "Artillery Weapons" },
-    { "id": "naphthaThrower", "names": ["Naphtha Thrower"], "type": "Artillery Weapons" },
-    { "id": "rocketBattery", "names": ["Rocket Battery"], "type": "Artillery Weapons" },
-    { "id": "titanMortar", "names": ["Titan Mortar"], "type": "Artillery Weapons" },
-    { "id": "trebuchetAndTrebuchetHeightChange", "names": ["Trebuchet (Height is changed to 3)"], "type": "Artillery Weapons" },
-    { "id": "trebuchet", "names": ["Trebuchet"], "type": "Artillery Weapons" },
-    { "id": "scorpion", "names": ["Scorpion"], "type": "Artillery Weapons" },
-    { "id": "splatterer", "names": ["Splatterer"], "type": "Artillery Weapons" },
-    { "id": "gitLauncher", "names": ["Git Launcher"], "type": "Artillery Weapons" },
-    { "id": "skewerer", "names": ["Skewerer"], "type": "Artillery Weapons" },
-    { "id": "rakachitMaussRifle", "names": ["Rakachit Mauss Rifle"], "type": "Artillery Weapons" },
-    { "id": "skorchitOrdnance", "names": ["Skorchit Ordnance"], "type": "Artillery Weapons" },
-    { "id": "standardBearer", "names": ["Standard Bearer"], "type": "Command Group" },
-    { "id": "musician", "names": ["Musician"], "type": "Command Group" },
-    { "id": "knightBanneret", "names": ["Knight Banneret"], "type": "Command Group" },
-    { "id": "general", "names": ["General"], "type": "Leadership" },
-    { "id": "battleStandardBearer", "names": ["Battle Standard Bearer"], "type": "Leadership" },
-    { "id": "captain", "names": ["Captain"], "type": "Leadership" },
-    { "id": "captainAndAttached", "names": ["Captain and Assigned"], "type": "Leadership" },
-    { "id": "solitary", "names": ["Solitary"], "type": "Leadership" },
-    { "id": "marshalGeneral", "names": ["General, Imperial Authority and +1 Dis"], "type": "Leadership" },
-    { "id": "bsbAndImperialAuthority", "names": ["Battle Standard Bearer and Imperial Authority"], "type": "Leadership" },
-    { "id": "generalAndTheDeadArise", "names": ["General and The Dead Arise"], "type": "Leadership" },
-    { "id": "exclusive", "names": ["Exclusive"], "type": "Leadership" },
-    { "id": "generalWildheart", "names": ["General, Disciplined and Wildheart"], "type": "Leadership" },
-    { "id": "lightTroops", "names": ["Light Troops"], "type": "Mount" },
-    { "id": "raidingChariotMount", "names": ["Raiding Chariot"], "type": "Mount" },
-    { "id": "razortuskChariot", "names": ["Razortusk Chariot"], "type": "Mount" },
-    { "id": "elvenHorse", "names": ["Elven Horse"], "type": "Mount" },
-    { "id": "raptor", "names": ["Raptor"], "type": "Mount" },
-    { "id": "blackmanePegasusMount", "names": ["Blackmane Pegasus"], "type": "Mount" },
-    { "id": "raptorChariot", "names": ["Raptor Chariot"], "type": "Mount" },
-    { "id": "manticoreMount", "names": ["Manticore"], "type": "Mount" },
-    { "id": "imperiousDragonMount", "names": ["Imperious Dragon"], "type": "Mount" },
-    { "id": "shieldBearers", "names": ["Shield Bearers"], "type": "Mount" },
-    { "id": "warThroneMount", "names": ["War Throne"], "type": "Mount" },
-    { "id": "darkPulpit", "names": ["Dark Pulpit"], "type": "Mount" },
-    { "id": "hellsteed", "names": ["Hellsteed"], "type": "Mount" },
-    { "id": "burningWheel", "names": ["Burning Wheel"], "type": "Mount" },
-    { "id": "greatBeastOfProphecyMount", "names": ["Great Beast of Prophecy"], "type": "Mount" },
-    { "id": "throneOfOverwhelmingSplendourMount", "names": ["Throne of Overwhelming Splendour"], "type": "Mount" },
-    { "id": "strixianSpirit", "names": ["Strixian Spirit"], "type": "Mount" },
-    { "id": "horse", "names": ["Horse"], "type": "Mount" },
-    { "id": "pegasusMount", "names": ["Riding Pegasus"], "type": "Mount" },
-    { "id": "youngGriffon", "names": ["Young Griffon"], "type": "Mount" },
-    { "id": "greatGriffonMount", "names": ["Great Griffon"], "type": "Mount" },
-    { "id": "commandingDragonMount", "names": ["Commanding Dragon"], "type": "Mount" },
-    { "id": "altarOfBattle", "names": ["Altar of Battle"], "type": "Mount" },
-    { "id": "arcaneEngine", "names": ["Arcane Engine"], "type": "Mount" },
-    { "id": "elvenHorse", "names": ["Elven Horse"], "type": "Mount" },
-    { "id": "giantEagle", "names": ["Giant Eagle"], "type": "Mount" },
-    { "id": "griffon", "names": ["Griffon"], "type": "Mount" },
-    { "id": "skySloop", "names": ["Sky Sloop"], "type": "Mount" },
-    { "id": "reaverChariotMount", "names": ["Reaver Chariot"], "type": "Mount" },
-    { "id": "lionChariot", "names": ["Lion Chariot"], "type": "Mount" },
-    { "id": "regalDragon", "names": ["Regal Dragon"], "type": "Mount" },
-    { "id": "ancientDragon", "names": ["Ancient Dragon"], "type": "Mount" },
-    { "id": "seatOfAuthorityMount", "names": ["Seat of Authority"], "type": "Mount" },
-    { "id": "lightTroopsLugarMULTILINE", "names": ["Light Troops, Ghost Step, Cha 4\" and Mob 6\""], "type": "Mount" },
-    { "id": "vassalSteed", "names": ["Steppe Steed"], "type": "Mount" },
-    { "id": "kadimChariotMount", "names": ["Kadim Chariot"], "type": "Mount" },
-    { "id": "bullOfShamutMount", "names": ["Bull of Shamut"], "type": "Mount" },
-    { "id": "greatBullOfShamutMount", "names": ["Great Bull of Shamut"], "type": "Mount" },
-    { "id": "infernalBastionMount", "names": ["Infernal Bastion"], "type": "Mount" },
-    { "id": "destrier", "names": ["Destrier"], "type": "Mount" },
-    { "id": "heraldicSteed", "names": ["Heraldic Steed"], "type": "Mount" },
-    { "id": "reveredUnicorn", "names": ["Revered Unicorn"], "type": "Mount" },
-    { "id": "pegasusCharger", "names": ["Pegasus Charger"], "type": "Mount" },
-    { "id": "hippogriff", "names": ["Hippogriff"], "type": "Mount" },
-    { "id": "feySteed", "names": ["Fey Steed"], "type": "Mount" },
-    { "id": "lightTroopsAndHandandaHalf", "names": ["Light Troops and Hand-and-a-Half"], "type": "Mount" },
-    { "id": "grunter", "names": ["Grunter"], "type": "Mount" },
-    { "id": "grunterChariotMount", "names": ["Grunter Chariot"], "type": "Mount" },
-    { "id": "wyvern", "names": ["Wyvern"], "type": "Mount" },
-    { "id": "beastie", "names": ["Beastie"], "type": "Mount" },
-    { "id": "beastieChariot", "names": ["Beastie Chariot"], "type": "Mount" },
-    { "id": "petMonster", "names": ["Pet Monster"], "type": "Mount" },
-    { "id": "gargantula", "names": ["Gargantula"], "type": "Mount" },
-    { "id": "tusker", "names": ["Tusker"], "type": "Mount" },
-    { "id": "rockAurochs", "names": ["Rock Aurochs"], "type": "Mount" },
-    { "id": "lightTroopsAndCloselyGuarded", "names": ["Light Troops and Closely Guarded"], "type": "Mount" },
-    { "id": "anurarchWardensMount", "names": ["Anurarch Wardens"], "type": "Mount" },
-    { "id": "saurianRaptor", "names": ["Saurian Raptor"], "type": "Mount" },
-    { "id": "mountainPteradon", "names": ["Mountain Pteradon"], "type": "Mount" },
-    { "id": "pouakaiSkyTyrant", "names": ["Pouakai Sky Tyrant"], "type": "Mount" },
-    { "id": "taurosaur", "names": ["Taurosaur"], "type": "Mount" },
-    { "id": "alphaCarnosaur", "names": ["Alpha Carnosaur"], "type": "Mount" },
-    { "id": "elvenHorse", "names": ["Elven Horse"], "type": "Mount" },
-    { "id": "greatElk", "names": ["Great Elk"], "type": "Mount" },
-    { "id": "sylvanUnicorn", "names": ["Sylvan Unicorn"], "type": "Mount" },
-    { "id": "forestEagle", "names": ["Forest Eagle"], "type": "Mount" },
-    { "id": "forestDragon", "names": ["Forest Dragon"], "type": "Mount" },
-    { "id": "skeletalHorse", "names": ["Skeletal Horse"], "type": "Mount" },
-    { "id": "skeletonChariotMount", "names": ["Skeleton Chariot"], "type": "Mount" },
-    { "id": "amuut", "names": ["Amuut"], "type": "Mount" },
-    { "id": "arkOfAgesMount", "names": ["Ark of Ages"], "type": "Mount" },
-    { "id": "shaGuardian", "names": ["Sha Guardian"], "type": "Mount" },
-    { "id": "skeletalSteed", "names": ["Skeletal Steed"], "type": "Mount" },
-    { "id": "spectralSteed", "names": ["Spectral Steed"], "type": "Mount" },
-    { "id": "cadaverWagon", "names": ["Cadaver Wagon"], "type": "Mount" },
-    { "id": "courtOfTheDamned", "names": ["Court of the Damned"], "type": "Mount" },
-    { "id": "shriekingHorror", "names": ["Shrieking Horror"], "type": "Mount" },
-    { "id": "monstrousRevenant", "names": ["Monstrous Revenant"], "type": "Mount" },
-    { "id": "zombieDragon", "names": ["Zombie Dragon"], "type": "Mount" },
-    { "id": "colossalZombieDragon", "names": ["Colossal Zombie Dragon"], "type": "Mount" },
-    { "id": "senatorialLitterMount", "names": ["Senatorial Litter"], "type": "Mount" },
-    { "id": "praetorianBrute", "names": ["Praetorian Brute"], "type": "Mount" },
-    { "id": "triumphalPlatformMount", "names": ["Triumphal Platform"], "type": "Mount" },
-    { "id": "sacredPlatformMount", "names": ["Sacred Platform"], "type": "Mount" },
-    { "id": "blackSteed", "names": ["Black Steed"], "type": "Mount" },
-    { "id": "shadowChaser", "names": ["Shadow Chaser"], "type": "Mount" },
-    { "id": "scythedSkywheel", "names": ["Scythed Skywheel"], "type": "Mount" },
-    { "id": "warDais", "names": ["War Dais"], "type": "Mount" },
-    { "id": "darkChariotMount", "names": ["Dark Chariot"], "type": "Mount" },
-    { "id": "battleshrine", "names": ["Battleshrine"], "type": "Mount" },
-    { "id": "karkadan", "names": ["Karkadan"], "type": "Mount" },
-    { "id": "chimera", "names": ["Chimera"], "type": "Mount" },
-    { "id": "wastelandBehemoth", "names": ["Wasteland Behemoth"], "type": "Mount" },
-    { "id": "wastelandDragon", "names": ["Wasteland Dragon"], "type": "Mount" },
-    { "id": "gnarledHideTotem", "names": ["Gnarled Hide Totem"], "type": "Totems", "army": "BH" },
-    { "id": "bloodedHornTotem", "names": ["Blooded Horn Totem"], "type": "Totems", "army": "BH" },
-    { "id": "cloudedEyeTotem", "names": ["Clouded Eye Totem"], "type": "Totems", "army": "BH" },
-    { "id": "blackWingTotem", "names": ["Black Wing Totem"], "type": "Totems", "army": "BH" },
-    { "id": "totemBearer", "names": ["Totem Bearer"], "type": "Totem Bearer", "army": "BH" },
-    { "id": "greaterTotemBearer", "names": ["Greater Totem Bearer"], "type": "Totem Bearer", "army": "BH" },
-    { "id": "runeOfRevocation", "names": ["Rune of Revocation"], "type": "Battle Runes", "army": "DH" },
-    { "id": "runeOfReckoning", "names": ["Rune of Reckoning"], "type": "Battle Runes", "army": "DH" },
-    { "id": "runeOfOaths", "names": ["Rune of Oaths"], "type": "Battle Runes", "army": "DH" },
-    { "id": "runeOfResolve", "names": ["Rune of Resolve"], "type": "Battle Runes", "army": "DH" },
-    { "id": "runeOfGleaming", "names": ["Rune of Gleaming"], "type": "Battle Runes", "army": "DH" },
-    { "id": "runeOfResilience", "names": ["Rune of Resilience"], "type": "Battle Runes", "army": "DH" },
-    { "id": "kaleidoscopicFlesh", "names": ["Kaleidoscopic Flesh"], "type": "Manifestations", "deity": "Father Chaos", "army": "DL" },
-    { "id": "hellishLarynx", "names": ["Hellish Larynx"], "type": "Manifestations", "deity": "Father Chaos", "army": "DL" },
-    { "id": "markOfTheEternalChampion", "names": ["Mark of the Eternal Champion"], "type": "Manifestations", "deity": "Father Chaos", "army": "DL" },
-    { "id": "mirroredScales", "names": ["Mirror Scales"], "type": "Manifestations", "deity": "Father Chaos", "army": "DL" },
-    { "id": "tramplingHooves", "names": ["Trampling Hooves"], "type": "Manifestations", "deity": "Father Chaos", "army": "DL" },
-    { "id": "centipedeLegs", "names": ["Centipede Legs"], "type": "Manifestations", "deity": "Father Chaos", "army": "DL" },
-    { "id": "hammerHand", "names": ["Hammer Hand"], "type": "Manifestations", "deity": "Father Chaos", "army": "DL" },
-    { "id": "brimstoneSecretions", "names": ["Brimstone Secretions"], "type": "Manifestations", "deity": "Father Chaos", "army": "DL" },
-    { "id": "chitinousScales", "names": ["Chitinous Scales"], "type": "Manifestations", "deity": "Father Chaos", "army": "DL" },
-    { "id": "darkHide", "names": ["Dark Hide"], "type": "Manifestations", "deity": "Father Chaos", "army": "DL" },
-    { "id": "hellCanWait", "names": ["Hell Can Wait"], "type": "Manifestations", "deity": "Father Chaos", "army": "DL" },
-    { "id": "chargedTendrils", "names": ["Charged Tendrils"], "type": "Manifestations", "deity": "Envy", "army": "DL" },
-    { "id": "piercingSpike", "names": ["Piercing Spike"], "type": "Manifestations", "deity": "Envy", "army": "DL" },
-    { "id": "venomSacs", "names": ["Venom Sacs"], "type": "Manifestations", "deity": "Envy", "army": "DL" },
-    { "id": "digestiveVomit", "names": ["Digestive Vomit"], "type": "Manifestations", "deity": "Gluttony", "army": "DL" },
-    { "id": "unhingingJaw", "names": ["Unhinging Jaw"], "type": "Manifestations", "deity": "Gluttony", "army": "DL" },
-    { "id": "unholyAppetite", "names": ["Unholy Appetite"], "type": "Manifestations", "deity": "Gluttony", "army": "DL" },
-    { "id": "smotheringCoils", "names": ["Smothering Coils"], "type": "Manifestations", "deity": "Greed", "army": "DL" },
-    { "id": "clingingIchor", "names": ["Clinging Ichor"], "type": "Manifestations", "deity": "Greed", "army": "DL" },
-    { "id": "segmentedShell", "names": ["Segmented Shell"], "type": "Manifestations", "deity": "Greed", "army": "DL" },
-    { "id": "hiddenKnives", "names": ["Hidden Knives"], "type": "Manifestations", "deity": "Lust", "army": "DL" },
-    { "id": "mesmerisingPlumage", "names": ["Mesmerising Plumage"], "type": "Manifestations", "deity": "Lust", "army": "DL" },
-    { "id": "hotBlood", "names": ["Hot Blood"], "type": "Manifestations", "deity": "Lust", "army": "DL" },
-    { "id": "goldenHelm", "names": ["Golden Helm"], "type": "Manifestations", "deity": "Pride", "army": "DL" },
-    { "id": "bronzeBackbone", "names": ["Bronze Backbone"], "type": "Manifestations", "deity": "Pride", "army": "DL" },
-    { "id": "hornsOfHubris", "names": ["Horns of Hubris"], "type": "Manifestations", "deity": "Pride", "army": "DL" },
-    { "id": "torporousTendrils", "names": ["Torporous Tendrils"], "type": "Manifestations", "deity": "Sloth", "army": "DL" },
-    { "id": "sorcerousAntennae", "names": ["Sorcerous Antennae"], "type": "Manifestations", "deity": "Sloth", "army": "DL" },
-    { "id": "allSeeingEye", "names": ["All-Seeing Eye"], "type": "Manifestations", "deity": "Sloth", "army": "DL" },
-    { "id": "curvedTusks", "names": ["Curved Tusks"], "type": "Manifestations", "deity": "Wrath", "army": "DL" },
-    { "id": "whipcrackTail", "names": ["Whipcrack Tail"], "type": "Manifestations", "deity": "Wrath", "army": "DL" },
-    { "id": "incendiaryIchor", "names": ["Incendiary Ichor"], "type": "Manifestations", "deity": "Wrath", "army": "DL" },
-    { "id": "masterOfCanreigTower", "names": ["Master of Canreig Tower"], "type": "Honour", "army": "HE" },
-    { "id": "highWardenOfTheFlame", "names": ["High Warden of the Flame"], "type": "Honour", "army": "HE" },
-    { "id": "fleetOfficer", "names": ["Fleet Officer"], "type": "Honour", "army": "HE" },
-    { "id": "queensCavalier", "names": ["Queen’s Cavalier"], "type": "Honour", "army": "HE" },
-    { "id": "royalHuntsman", "names": ["Royal Huntsman"], "type": "Honour", "army": "HE" },
-    { "id": "grandmasterOfTheSword", "names": ["Grandmaster of the Sword"], "type": "Honour", "army": "HE" },
-    { "id": "queensCompanion", "names": ["Queen’s Companion"], "type": "Honour", "army": "HE" },
-    { "id": "asfadScholar", "names": ["Asfad Scholar"], "type": "Honour", "army": "HE" },
-    { "id": "orderOfTheFieryHeart", "names": ["Order of the Fiery Heart"], "type": "Honour", "army": "HE" },
-    { "id": "prophetOfAshuruk", "names": ["Prophet of Ashuruk"], "type": "Deity" },
-    { "id": "prophetOfLugar", "names": ["Prophet of Lugar"], "type": "Deity" },
-    { "id": "prophetOfNezibkesh", "names": ["Prophet of Nezibkesh"], "type": "Deity" },
-    { "id": "prophetOfShamut", "names": ["Prophet of Shamut"], "type": "Deity" },
-    { "id": "valour", "names": ["Valour"], "type": "Knightly Principle" },
-    { "id": "justice", "names": ["Justice"], "type": "Knightly Principle" },
-    { "id": "honour", "names": ["Honour"], "type": "Knightly Principle" },
-    { "id": "generosity", "names": ["Generosity"], "type": "Knightly Principle" },
-    { "id": "forbearance", "names": ["Forbearance"], "type": "Knightly Principle" },
-    { "id": "faith", "names": ["Faith"], "type": "Knightly Principle" },
-    { "id": "excellence", "names": ["Excellence"], "type": "Knightly Principle" },
-    { "id": "quin", "names": ["Quin"], "type": "Heroic Traits" },
-    { "id": "minstrel", "names": ["Minstrel"], "type": "Heroic Traits" },
-    { "id": "cleric", "names": ["Cleric"], "type": "Heroic Traits" },
-    { "id": "castellan", "names": ["Castellan"], "type": "Heroic Traits" },
-    { "id": "bannerman", "names": ["Bannerman"], "type": "Heroic Traits" },
-    { "id": "godspeaker", "names": ["Godspeaker"], "type": "Big Name", "army": "OK" },
-    { "id": "gutRoarer", "names": ["Gut Roarer"], "type": "Big Name", "army": "OK" },
-    { "id": "hoardmaster", "names": ["Hoardmaster"], "type": "Big Name", "army": "OK" },
-    { "id": "trolleater", "names": ["Trolleater"], "type": "Big Name", "army": "OK" },
-    { "id": "spinesplitter", "names": ["Spinesplitter"], "type": "Big Name", "army": "OK" },
-    { "id": "firebrand", "names": ["Firebrand"], "type": "Big Name", "army": "OK" },
-    { "id": "headhunterOk", "names": ["Headhunter"], "type": "Big Name", "army": "OK" },
-    { "id": "scraplord", "names": ["Scraplord"], "type": "Big Name", "army": "OK" },
-    { "id": "rottenjaw", "names": ["Rottenjaw"], "type": "Big Name", "army": "OK" },
-    { "id": "bridgeTroll", "names": ["Bridge Troll"], "type": "Troll Race" },
-    { "id": "forestTroll", "names": ["Forest Troll"], "type": "Troll Race" },
-    { "id": "TODO", "names": ["river troll"], "type": "Troll Race" },
-    { "id": "monolithOfVitalism", "names": ["Monolith of Vitalism"], "type": "Howdah", "army": "SA" },
-    { "id": "lodestoneShield", "names": ["Lodestone Shield"], "type": "Howdah", "army": "SA" },
-    { "id": "magneticGreatBow", "names": ["Magnetic Great Bow"], "type": "Howdah", "army": "SA" },
-    { "id": "venomousFortress", "names": ["Venomous Fortress"], "type": "Howdah", "army": "SA" },
-    { "id": "carvedWisdom", "names": ["Carved Wisdom"], "type": "Howdah", "army": "SA" },
-    { "id": "suncatcherCrystal", "names": ["Suncatcher Crystal"], "type": "Howdah", "army": "SA" },
-    { "id": "TODO", "names": ["veil mastery"], "type": "Arcane Mastery" },
-    { "id": "forbiddenMastery", "names": ["Forbidden Mastery"], "type": "Arcane Mastery" },
-    { "id": "eternalMastery", "names": ["Eternal Mastery"], "type": "Arcane Mastery" },
-    { "id": "TODO", "names": ["farseeing mastery"], "type": "Arcane Mastery" },
-    { "id": "mystifyingMastery", "names": ["Mystifying Mastery"], "type": "Telepathic Mastery" },
-    { "id": "TODO", "names": ["maddening mastery"], "type": "Telepathic Mastery" },
-    { "id": "TODO", "names": ["invasive mastery"], "type": "Telepathic Mastery" },
-    { "id": "guidingMastery", "names": ["Guiding Mastery"], "type": "Telepathic Mastery" },
-    { "id": "forestGuardian", "names": ["Forest Guardian"], "type": "Kindred", "army": "SE" },
-    { "id": "bladedancer", "names": ["Blade Dancer"], "type": "Kindred", "army": "SE" },
-    { "id": "wildhunter", "names": ["Wild Hunter"], "type": "Kindred", "army": "SE" },
-    { "id": "pathfinder", "names": ["Pathfinder"], "type": "Kindred", "army": "SE" },
-    { "id": "shapeshifter", "names": ["Shapeshifter"], "type": "Kindred", "army": "SE" },
-    { "id": "entanglingVines", "names": ["Entangling Vines"], "type": "Aspect of Nature", "army": "SE" },
-    { "id": "scarredBark", "names": ["Scarred Bark"], "type": "Aspect of Nature", "army": "SE" },
-    { "id": "toxicSpores", "names": ["Toxic Spores"], "type": "Aspect of Nature", "army": "SE" },
-    { "id": "oakenCrown", "names": ["Oaken Crown"], "type": "Aspect of Nature", "army": "SE" },
-    { "id": "verdantRebirth", "names": ["Verdant Rebirth"], "type": "Aspect of Nature", "army": "SE" },
-    { "id": "lordOfTheBarrowLegion", "names": ["Lord of the Barrow Legion"], "type": "Lord of Undeath" },
-    { "id": "commanderOfTheterracottaArmy", "names": ["Commander of the Terracotta Army"], "type": "Lord of Undeath" },
-    { "id": "deathlessNoble", "names": ["Deathless Noble"], "type": "Occupation" },
-    { "id": "tombArchitect", "names": ["Tomb Architect"], "type": "Occupation" },
-    { "id": "tombHarbinger", "names": ["Tomb Harbinger"], "type": "Occupation" },
-    { "id": "lahmia", "names": ["Lahmia"], "type": "Ancestral Blood Power", "army": "VC" },
-    { "id": "sangreal", "names": ["Sangreal"], "type": "Ancestral Blood Power", "army": "VC" },
-    { "id": "strigoi", "names": ["Strigoi"], "type": "Ancestral Blood Power", "army": "VC" },
-    { "id": "vetala", "names": ["Vetala"], "type": "Ancestral Blood Power", "army": "VC" },
-    { "id": "bloodMagic", "names": ["Blood Magic"], "type": "Blood Powers", "army": "VC" },
-    { "id": "commandment", "names": ["Commandment"], "type": "Blood Powers", "army": "VC" },
-    { "id": "eternalDuellist", "names": ["Eternal Duellist"], "type": "Blood Powers", "army": "VC" },
-    { "id": "ghoulLord", "names": ["Ghoul Lord"], "type": "Blood Powers", "army": "VC" },
-    { "id": "arcaneKnowledge", "names": ["Arcane Knowledge"], "type": "Blood Powers", "army": "VC" },
-    { "id": "monsterHunter", "names": ["Monster Hunter"], "type": "Blood Powers", "army": "VC" },
-    { "id": "crimsonRage", "names": ["Crimson Rage"], "type": "Blood Powers", "army": "VC" },
-    { "id": "stormCaller", "names": ["Storm Caller"], "type": "Blood Powers", "army": "VC" },
-    { "id": "flyingHorror", "names": ["Flying Horror"], "type": "Blood Powers", "army": "VC" },
-    { "id": "mesmerisingGaze", "names": ["Mesmerising Gaze"], "type": "Blood Powers", "army": "VC" },
-    { "id": "unbreakableWill", "names": ["Unbreakable Will"], "type": "Blood Powers", "army": "VC" },
-    { "id": "mysteriesOfTheNight", "names": ["Mysteries of the Night"], "type": "Blood Powers", "army": "VC" },
-    { "id": "bestialBulk", "names": ["Bestial Bulk"], "type": "Blood Powers", "army": "VC" },
-    { "id": "pontifexMaximus", "names": ["Pontifex Maximus"], "type": "Mortal Origin" },
-    { "id": "iAmTheSenate", "names": ["I am the Senate"], "type": "Mortal Origin" },
-    { "id": "lordOfTheLegions", "names": ["Lord of the Legions"], "type": "Mortal Origin" },
-    { "id": "girdedByAcratos", "names": ["Girded by Acratos"], "type": "Patron Deity" },
-    { "id": "fortifiedByUdius", "names": ["Fortified by Udius"], "type": "Patron Deity" },
-    { "id": "enlightenedByFavana", "names": ["Enlightened by Favana"], "type": "Patron Deity" },
-    { "id": "fetthisFleshmaster", "names": ["Fetthis Fleshmaster"], "type": "House" },
-    { "id": "rakachitTechnocrat", "names": ["Rakachit Technocrat"], "type": "House" },
-    { "id": "skorchitAlchemist", "names": ["Skorchit Alchemist"], "type": "House" },
-    { "id": "stygianOverseer", "names": ["Stygian Overseer"], "type": "House" },
-    { "id": "envy", "names": ["Envy"], "type": "Favour" },
-    { "id": "gluttony", "names": ["Gluttony"], "type": "Favour" },
-    { "id": "greed", "names": ["Greed"], "type": "Favour" },
-    { "id": "lust", "names": ["Lust"], "type": "Favour" },
-    { "id": "pride", "names": ["Pride"], "type": "Favour" },
-    { "id": "sloth", "names": ["Sloth"], "type": "Favour" },
-    { "id": "wrath", "names": ["Wrath"], "type": "Favour" },
-    { "id": "daemonicWings", "names": ["Daemonic Wings"], "type": "Gifts of the Dark Gods" },
-    { "id": "darkPrelate", "names": ["Dark Prelate"], "type": "Gifts of the Dark Gods" },
-    { "id": "entropicAura", "names": ["Entropic Aura"], "type": "Gifts of the Dark Gods" },
-    { "id": "idolOfSpite", "names": ["Idol of Spite"], "type": "Gifts of the Dark Gods" },
-    { "id": "luckOfTheDarkGods", "names": ["Luck of the Dark Gods"], "type": "Gifts of the Dark Gods" },
-
-    { "id": "vanguard", "names": ["Vanguard"], "type": "Special Rule" },
-    { "id": "shield", "names": ["Shield"], "type": "Armour" },
-    { "id": "bigBrother", "names": ["Big Brother"], "type": "Special Rule" },
-    { "id": "ambushBattlefieldEdge", "names": ["Ambush (Battlefield Edge)"], "type": "Special Rule" },
-    { "id": "musicianAndStandardBearer", "names": ["Musician and Standard Bearer"], "type": "Command Group" },
-    { "id": "cavalryBow", "names": ["Cavalry Shortbow"], "type": "Shooting Weapons" },
-    { "id": "scout", "names": ["Scout"], "type": "Special Rule" },
-    { "id": "ambush", "names": ["Ambush"], "type": "Special Rule" },
-
-    { "id": "uprootedTree", "names": ["Uprooted Tree"], "type": "Melee Weapons", "army": "BH" },
-    { "id": "lightTroopsAndVanguard", "names": ["Light Troops and Vanguard"], "type": "Mount", "army": "BH" },
-    { "id": "drunk", "names": ["Drunk"], "type": "Special Rule", "army": "BH" },
-    { "id": "lootedBooze", "names": ["Looted Booze"], "type": "Special Rule", "army": "BH" },
-    { "id": "huntingCall", "names": ["Hunting Call"], "type": "Leadership", "army": "BH" },
-
-    { "id": "altarOfNabh", "names": ["Altar of Nabh"], "type": "Divine Altar", "army": "DE" },
-    { "id": "altarOfTila", "names": ["Altar of Tila"], "type": "Divine Altar", "army": "DE" },
-    { "id": "altarOfYema", "names": ["Altar of Yema"], "type": "Divine Altar", "army": "DE" },
-    { "id": "templeAcolytes", "names": ["Temple Acolytes"], "type": "Unit Option", "army": "DE" },
-    { "id": "warlockAcolytes", "names": ["Warlock Acolytes"], "type": "Unit Option", "army": "DE" },
-    { "id": "academyCommander", "names": ["Academy Commander"], "type": "Unit Option", "army": "DE" },
-    { "id": "beastmaster", "names": ["Beastmaster"], "type": "Unit Option", "army": "DE" },
-    { "id": "decoratedCorsair", "names": ["Decorated Corsair"], "type": "Unit Option", "army": "DE" },
-    { "id": "colossalKraken", "names": ["Colossal Kraken"], "type": "Unit Option", "army": "DE" },
-    { "id": "extraordinarySpecimen", "names": ["Extraordinary Specimen"], "type": "Unit Option", "army": "DE" },
-    { "id": "commandingPresence", "names": ["Commanding Presence"], "type": "Unit Option", "army": "DE" },
-
-    { "id": "monsterSeeker", "names": ["Monster Seeker"], "type": "Unit Option", "army": "DH" },
-    { "id": "grimResolve", "names": ["Grim Resolve"], "type": "Unit Option", "army": "DH" },
-    { "id": "shieldAndShieldWall", "names": ["Shield and Shield Wall"], "type": "Melee Weapons", "army": "DH" },
-    { "id": "ancientGrudge", "names": ["Ancient Grudge"], "type": "Leadership", "army": "DH" },
-    { "id": "greatWeaponAndShield", "names": ["Great Weapon and Shield"], "type": "Melee Weapons", "army": "DH" },
-    { "id": "holdstone", "names": ["Holdstone"], "type": "Special Rule", "army": "DH" },
-    { "TODO": "Fieldartillery option; type guessed", "id": "flamingShots", "names": ["Flaming Shots"], "type": "Artillery Weapons", "army": "DH" },
-    { "id": "cragWarden", "names": ["Crag Warden"], "type": "Special Rule", "army": "DH" },
-    { "id": "brothersOfVengeance", "names": ["Brothers of Vengeance"], "type": "Unit Option", "army": "DH" },
-    { "id": "shrapnelGrenades", "names": ["Shrapnel Grenades"], "type": "Shooting Weapons", "army": "DH" },
-    { "id": "shrapnelBombs", "names": ["Shrapnel Bombs"], "type": "Shooting Weapons", "army": "DH" },
-
-    { "id": "favouredOfPride", "names": ["Favoured of Pride"], "type": "Favour", "army": "DL" },
-    { "id": "favouredOfGluttony", "names": ["Favoured of Gluttony"], "type": "Favour", "army": "DL" },
-    { "id": "favouredOfWrath", "names": ["Favoured of Wrath"], "type": "Favour", "army": "DL" },
-    { "id": "favouredOfGreed", "names": ["Favoured of Greed"], "type": "Favour", "army": "DL" },
-    { "id": "favouredOfSloth", "names": ["Favoured of Sloth"], "type": "Favour", "army": "DL" },
-    { "id": "favouredOfEnvy", "names": ["Favoured of Envy"], "type": "Favour", "army": "DL" },
-    { "id": "favouredOfLust", "names": ["Favoured of Lust"], "type": "Favour", "army": "DL" },
-    { "id": "horrifyingAppendage", "names": ["Horrifying Appendage"], "type": "Manifestations", "deity": "Father Chaos", "army": "DL" },
-    { "id": "feathersOfShadows", "names": ["Feathers of Shadows"], "type": "Manifestations", "deity": "Father Chaos", "army": "DL" },
-    { "id": "engineOfDamnation", "names": ["Engine of Damnation"], "type": "Unit Option", "army": "DL" },
-    { "id": "threshingEngine", "names": ["Threshing Engine"], "type": "Unit Option", "army": "DL" },
-    { "id": "hordeThresher", "names": ["Horde Thresher"], "type": "Unit Option", "army": "DL" },
-    { "id": "legionThresher", "names": ["Legion Thresher"], "type": "Unit Option", "army": "DL" },
-
-    { "id": "horseAndLightTroops", "names": ["Horse and Light Troops"], "type": "Mount", "army": "EoS" },
-    { "id": "hidden", "names": ["Hidden"], "type": "Special Rule", "army": "EoS" },
-    { "id": "irregulars", "names": ["Irregulars"], "type": "Special Rule", "army": "EoS" },
-    { "id": "imperialPrince", "names": ["Imperial Prince"], "type": "Leadership", "army": "EoS" },
-    { "id": "greatTactician", "names": ["Great Tactician"], "type": "Leadership", "army": "EoS" },
-    { "id": "zealot", "names": ["Zealot"], "type": "Special Rule", "army": "EoS" },
-
-    { "id": "dragonforgedArmour", "names": ["Dragonforged Armour"], "type": "Armour", "army": "HE" },
-    { "id": "arandaiSpear", "names": ["Arandai Spear"], "type": "Melee Weapons", "army": "HE" },
-    { "id": "firePhoenix", "names": ["Fire Phoenix"], "type": "Unit Option", "army": "HE" },
-    { "id": "frostPhoenix", "names": ["Frost Phoenix"], "type": "Unit Option", "army": "HE" },
-    { "id": "wardensBond", "names": ["Warden’s Bond"], "type": "Unit Option", "army": "HE" },
-
-    { "id": "infernalLash", "names": ["Infernal Lash"], "type": "Melee Weapons", "army": "ID" },
-    { "id": "towerShield", "names": ["Tower Shield"], "type": "Armour", "army": "ID" },
-    { "id": "exclusiveCitadelGuardAndFlintlockAxes", "names": ["Flintlock Axe and Exclusive (Citadel Guard)"], "type": "Unit Option", "army": "ID" },
-    { "id": "exclusiveinfernalWarriorAndGreatWeapon", "names": ["Great Weapon and Exclusive (Infernal Warrior)"], "type": "Unit Option", "army": "ID" },
-    { "id": "rockCrusher", "names": ["Rock Crusher"], "type": "Unit Option", "army": "ID" },
-    { "id": "zigguratRegulars", "names": ["Ziggurat Regulars"], "type": "Unit Option", "army": "ID" },
-    { "id": "walkingVolcano", "names": ["Walking Volcano"], "type": "Unit Option", "army": "ID" },
-    { "id": "walkingEarthquake", "names": ["Walking Earthquake"], "type": "Unit Option", "army": "ID" },
-    { "id": "keysToTheCitadel", "names": ["Keys to the Citadel"], "type": "Unit Option", "army": "ID" },
-    { "id": "lightTroopsAndfanTheFlames", "names": ["Light Troops and Fan the Flames"], "type": "Mount", "army": "ID" },
-    { "id": "taurukhRitual", "names": ["Taurukh Ritual"], "type": "Mount", "army": "ID" },
-
-    { "id": "sainted", "names": ["Sainted"], "type": "Special Rule", "army": "KoE" },
-    { "id": "hoodedMen", "names": ["Hooded Men"], "type": "Unit Option", "army": "KoE" },
-    { "id": "crossbowsAndVanguard", "names": ["Crossbow and Vanguard"], "type": "Unit Option", "army": "KoE" },
-    { "id": "preparedPosition", "names": ["Prepared Position"], "type": "Special Rule", "army": "KoE" },
-    { "id": "theFatedHour", "names": ["The Fated Hour"], "type": "Unit Option", "army": "KoE" },
-    { "id": "championOfTheGreenKnight", "names": ["Champion of the Green Knight"], "type": "Unit Option", "army": "KoE" },
-    { "id": "chosenOfTheSnowChilde", "names": ["Chosen of the Snow Childe"], "type": "Unit Option", "army": "KoE" },
-    { "id": "wardenOfTheHoodedMan", "names": ["Warden of the Hooded Man"], "type": "Unit Option", "army": "KoE" },
-    { "id": "longbowWithShotsThree", "names": ["Longbow with Shots 3"], "type": "Shooting Weapons", "army": "KoE" },
-    { "id": "solemnOath", "names": ["Solemn Oath"], "type": "Unit Option", "army": "KoE" },
-    { "id": "ordoWardens", "names": ["Ordo Wardens"], "type": "Unit Option", "army": "KoE" },
-    { "id": "castleGuard", "names": ["Castle Guard"], "type": "Unit Option", "army": "KoE" },
-    { "id": "knightsForlorn", "names": ["Knights Forlorn"], "type": "Unit Option", "army": "KoE" },
-    { "id": "courtierOfTheDawn", "names": ["Courtier of the Dawn"], "type": "Unit Option", "army": "KoE" },
-    { "id": "courtierOfTheDusk", "names": ["Courtier of the Dusk"], "type": "Unit Option", "army": "KoE" },
-
-    { "id": "huntingSpearAndIronFist", "names": ["Iron Fist and Hunting Spear"], "type": "Shooting Weapons", "army": "OK" },
-    { "id": "braceOfOgrePistolsVeterans", "names": ["Brace of Ogre Pistols and Lethal Strike (Shooting)"], "type": "Shooting Weapons", "army": "OK" },
-    { "id": "leaderOfThePack", "names": ["Leader of the Pack"], "type": "Unit Option", "army": "OK" },
-    { "id": "scoutAndVanguard", "names": ["Scout and Vanguard"], "type": "Special Rule", "army": "OK" },
-    { "id": "firstStrike", "names": ["First Strike"], "type": "Special Rule", "army": "OK" },
-    { "id": "lethalStrike", "names": ["Lethal Strike"], "type": "Special Rule", "army": "OK" },
-    { "id": "devastatingCharge", "names": ["Devastating Charge"], "type": "Special Rule", "army": "OK" },
-    { "id": "magicResistance", "names": ["Magic Resistance"], "type": "Special Rule", "army": "OK" },
-    { "id": "swiftstride", "names": ["Swiftstride"], "type": "Special Rule", "army": "OK" },
-    { "id": "bodyguard", "names": ["Bodyguard"], "type": "Special Rule", "army": "OK" },
-
-    { "id": "creepycrawlies", "names": ["Creepy-Crawlies"], "type": "Unit Option", "army": "OnG" },
-    { "id": "creepyCrawlies", "names": ["Creepy-Crawlies"], "type": "Unit Option", "army": "OnG" },
-    { "id": "creepers", "names": ["Creepers"], "type": "Unit Option", "army": "OnG" },
-    { "id": "headbashers", "names": ["Headbashers"], "type": "Unit Option", "army": "OnG" },
-    { "id": "herd", "names": ["Herd"], "type": "Unit Option", "army": "OnG" },
-    { "id": "dashers", "names": ["Dashers"], "type": "Unit Option", "army": "OnG" },
-    { "id": "poisonedSpear", "names": ["Poisoned Spear"], "type": "Melee Weapons", "army": "OnG" },
-    { "id": "darrmuAndGoblinGardens", "names": ["Darrmu and Goblin Gardens"], "type": "Leadership", "army": "OnG" },
-    { "id": "darrmu", "names": ["Darrmu"], "type": "Leadership", "army": "OnG" },
-    { "id": "cavalryBowAndSpies", "names": ["Cavalry Shortbow and Spies"], "type": "Shooting Weapons", "army": "OnG" },
-    { "id": "netter", "names": ["Netter"], "type": "Unit Option", "army": "OnG" },
-    { "id": "ongHeadhunter", "names": ["Headhunter"], "type": "Unit Option", "army": "OnG" },
-    { "id": "mauler", "names": ["Mauler"], "type": "Unit Option", "army": "OnG" },
-    { "id": "immenseBulk", "names": ["Immense Bulk"], "type": "Unit Option", "army": "OnG" },
-    { "id": "slitheringFrame", "names": ["Slithering Frame"], "type": "Unit Option", "army": "OnG" },
-    { "id": "scarredCarapace", "names": ["Scarred Carapace"], "type": "Unit Option", "army": "OnG" },
-    { "id": "wickedHorns", "names": ["Wicked Horns"], "type": "Unit Option", "army": "OnG" },
-    { "id": "belovedMascot", "names": ["Beloved Mascot"], "type": "Unit Option", "army": "OnG" },
-    { "id": "armedToTheTeeth", "names": ["Armed to the Teeth"], "type": "Unit Option", "army": "OnG" },
-    { "id": "tribeLeader", "names": ["Tribe Leader"], "type": "Leadership", "army": "OnG" },
-    { "id": "tribeLeaderAndOrcHorde", "names": ["Tribe Leader and Orc Horde"], "type": "Leadership", "army": "OnG" },
-    { "id": "huntsmanSpider", "names": ["Huntsman Spider"], "type": "Unit Option", "army": "OnG" },
-    { "id": "caveTroll", "names": ["Cave Troll"], "type": "Troll Race", "army": "OnG" },
-    { "id": "bigWing", "names": ["Big Wing"], "type": "Unit Option", "army": "OnG" },
-
-    { "id": "rex", "names": ["Rex"], "type": "Unit Option", "army": "SA" },
-    { "id": "huntLeader", "names": ["Hunt Leader"], "type": "Unit Option", "army": "SA" },
-    { "id": "skinkMentor", "names": ["Skink Mentor"], "type": "Unit Option", "army": "SA" },
-    { "id": "teguMentor", "names": ["Tegu Mentor"], "type": "Unit Option", "army": "SA" },
-    { "id": "combatLegend", "names": ["Combat Legend"], "type": "Unit Option", "army": "SA" },
-    { "id": "ambushfriendlyTitanopod", "names": ["Ambush (Friendly Titanopod)"], "type": "Special Rule", "army": "SA" },
-    { "id": "corrosiveSpitter", "names": ["Corrosive Spitter"], "type": "Unit Option", "army": "SA" },
-    { "id": "blowpipe", "names": ["Blowpipe"], "type": "Shooting Weapons", "army": "SA" },
-    { "id": "chameleon", "names": ["Chameleon"], "type": "Special Rule", "army": "SA" },
-    { "id": "chameleonAndHardTarget", "names": ["Chameleon and Hard Target"], "type": "Special Rule", "army": "SA" },
-    { "id": "masterStrategist", "names": ["Master Strategist"], "type": "Unit Option", "army": "SA" },
-    { "id": "skinkVeteranOnFootMULTILINE", "names": ["Light Troops, Assigned and Strider (Water Terrain)"], "type": "Mount", "army": "SA" },
-    { "id": "lightTroopsAndWaterTerrain", "names": ["Light Troops and Strider (Water Terrain)"], "type": "Mount", "army": "SA" },
-    { "id": "greatProtector", "names": ["Great Protector"], "type": "Unit Option", "army": "SA" },
-
-    { "id": "elvenCloak", "names": ["Elven Cloak"], "type": "Armour", "army": "SE" },
-    { "id": "clearingSpirits", "names": ["Clearing Spirits"], "type": "Unit Option", "army": "SE" },
-    { "id": "heathHunters", "names": ["Heath Hunters"], "type": "Unit Option", "army": "SE" },
-    { "id": "heathLancers", "names": ["Heath Lancers"], "type": "Unit Option", "army": "SE" },
-    { "id": "skirmisherKestrels", "names": ["Skirmisher, Light Lance and Sylvan Bow"], "type": "Unit Option", "army": "SE" },
-
-    { "id": "terracottaArmy", "names": ["Terracotta Army"], "type": "Army Organisation", "army": "UD" },
-    { "id": "barrowLegion", "names": ["Barrow Legion"], "type": "Army Organisation", "army": "UD" },
-    { "id": "scalesOfDestiny", "names": ["Scales of Destiny"], "type": "Unit Option", "army": "UD" },
-    { "id": "soulConduitAndHierophant", "names": ["Soul Conduit and Hierophant"], "type": "Unit Option", "army": "UD" },
-    { "id": "barrowLegionWithShaGuardian", "names": ["Barrow Legion on Sha Guardian"], "type": "Army Organisation", "army": "UD" },
-    { "id": "commanderOfTheterracottaArmyAndGeneral", "names": ["Commander of the Terracotta Army and General"], "type": "Leadership", "army": "UD" },
-    { "id": "lordOfTheBarrowLegionAndGeneral", "names": ["Lord of the Barrow Legion and General"], "type": "Leadership", "army": "UD" },
-    { "id": "curseOfThePharaohAndGeneral", "names": ["Curse of the Pharaoh and General"], "type": "Leadership", "army": "UD" },
-    { "id": "terracottaArmyAndLoseAmbush", "names": ["Terracotta Army and loses Ambush"], "type": "Army Organisation", "army": "UD" },
-    { "id": "barrowLegionAndGhastlySwarm", "names": ["Barrow Legion and Ghastly Swarm"], "type": "Army Organisation", "army": "UD" },
-    { "id": "ambushopenTerrain", "names": ["Ambush (Open Terrain)"], "type": "Special Rule", "army": "UD" },
-    { "id": "ambushOpenTerrain", "names": ["Ambush (Open Terrain)"], "type": "Special Rule", "army": "UD" },
-    { "TODO": "No group in skeletonChariotMount.json; unsure if it is an option or a mount (name taken from loc)", "id": "chariotOfNephetRa", "names": ["Chariot of Nephet-Râ"], "type": "Mount", "army": "UD" },
-
-    { "id": "extendedChassis", "names": ["Extended Chassis"], "type": "Unit Option", "army": "VC" },
-    { "id": "greatMonstrousRevenant", "names": ["Great Monstrous Revenant"], "type": "Mount", "army": "VC" },
-    { "TODO": "Option in 'magic' group of Necromancer; unsure whether it is an option or a wizard path", "id": "lich", "names": ["Lich"], "type": "Unit Option", "army": "VC" },
-    { "id": "gatesOfTheNetherworld", "names": ["Gates of the Netherworld"], "type": "Unit Option", "army": "VC" },
-    { "id": "generalVampire", "names": ["General, Disciplined and The Dead Arise"], "type": "Leadership", "army": "VC" },
-
-    { "id": "underworldBeast", "names": ["Underworld Beast"], "type": "Unit Option", "army": "VS" },
-    { "TODO": "Top-level rule option on Blackfur Veterans; loc only has bloodfurPraetorian (singular), unsure it is the same entry", "id": "bloodfurPraetoriansRule", "names": ["Bloodfur Praetorian"], "type": "Unit Option", "army": "VS" },
-    { "id": "bloodpoxBlades", "names": ["Bloodpox Blades"], "type": "Melee Weapons", "army": "VS" },
-    { "id": "plagueFlail", "names": ["Plague Flail"], "type": "Melee Weapons", "army": "VS" },
-    { "id": "whisperingBell", "names": ["Whispering Bell"], "type": "Unit Option", "army": "VS" },
-    { "id": "pestilentPulpit", "names": ["Pestilent Pulpit"], "type": "Unit Option", "army": "VS" },
-    { "id": "caelysianPantheonOption", "names": ["Caelysian Pantheon"], "type": "Unit Option", "army": "VS" },
-    { "id": "cultOfErrahmanOption", "names": ["Cult of Errahman"], "type": "Unit Option", "army": "VS" },
-    { "id": "tunnelDigger", "names": ["Tunnel Digger"], "type": "Unit Option", "army": "VS" },
-
-    { "id": "trophyRack", "names": ["Trophy Rack"], "type": "Unit Option", "army": "WDG" },
-    { "id": "wings", "names": ["Wings"], "type": "Unit Option", "army": "WDG" },
-    { "id": "spikedShield", "names": ["Spiked Shield"], "type": "Melee Weapons", "army": "WDG" },
-    { "id": "damnation", "names": ["Damnation"], "type": "Unit Option", "army": "WDG" },
-    { "id": "monstrousFamiliar", "names": ["Monstrous Familiar"], "type": "Unit Option", "army": "WDG" },
-    { "id": "tribalWarspear", "names": ["Tribal Warspear"], "type": "Melee Weapons", "army": "WDG" },
-    { "id": "additionalLimbs", "names": ["Additional Limbs"], "type": "Unit Option", "army": "WDG" }
+    {
+        "id": "alchemy",
+        "names": [
+            "Alchemy",
+            "Alchimie",
+            "Alchimia",
+            "Alquimia"
+        ],
+        "type": "Path"
+    },
+    {
+        "id": "cosmology",
+        "names": [
+            "Cosmology",
+            "Cosmologie",
+            "Cosmologia",
+            "Cosmología"
+        ],
+        "type": "Path"
+    },
+    {
+        "id": "divination",
+        "names": [
+            "Divination",
+            "Divinazione",
+            "Adivinación"
+        ],
+        "type": "Path"
+    },
+    {
+        "id": "druidism",
+        "names": [
+            "Druidism",
+            "Druidisme",
+            "Druidismo"
+        ],
+        "type": "Path"
+    },
+    {
+        "id": "evocation",
+        "names": [
+            "Evocation",
+            "Évocation",
+            "Evocazione",
+            "Evocación"
+        ],
+        "type": "Path"
+    },
+    {
+        "id": "occultism",
+        "names": [
+            "Occultism",
+            "Occultisme",
+            "Occultismo",
+            "Ocultismo"
+        ],
+        "type": "Path"
+    },
+    {
+        "id": "pyromancy",
+        "names": [
+            "Pyromancy",
+            "Pyromancie",
+            "Piromanzia",
+            "Piromancia"
+        ],
+        "type": "Path"
+    },
+    {
+        "id": "shamanism",
+        "names": [
+            "Shamanism",
+            "Chamanisme",
+            "Sciamanismo",
+            "Chamanismo"
+        ],
+        "type": "Path"
+    },
+    {
+        "id": "thaumaturgy",
+        "names": [
+            "Thaumaturgy",
+            "Thaumaturgie",
+            "Taumaturgia"
+        ],
+        "type": "Path"
+    },
+    {
+        "id": "witchcraft",
+        "names": [
+            "Witchcraft",
+            "Sorcellerie",
+            "Stregoneria",
+            "Brujería"
+        ],
+        "type": "Path"
+    },
+    {
+        "id": "wizardApprentice",
+        "names": [
+            "Wizard Apprentice"
+        ],
+        "type": "Wizard Level"
+    },
+    {
+        "id": "wizardAdept",
+        "names": [
+            "Wizard Adept"
+        ],
+        "type": "Wizard Level"
+    },
+    {
+        "id": "wizardConclave",
+        "names": [
+            "Wizard Conclave"
+        ],
+        "type": "Wizard Level"
+    },
+    {
+        "id": "wizardMaster",
+        "names": [
+            "Wizard Master"
+        ],
+        "type": "Wizard Level"
+    },
+    {
+        "id": "alchemySpellOne",
+        "names": [
+            "Living Steel"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "alchemySpellTwo",
+        "names": [
+            "Corruption of Tin"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "alchemySpellThree",
+        "names": [
+            "Chalice of Gold"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "alchemySpellFour",
+        "names": [
+            "Silver Spike"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "alchemySpellFive",
+        "names": [
+            "Word of Iron"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "alchemySpellSix",
+        "names": [
+            "Quicksilver Lash"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "cosmologySpellOne",
+        "names": [
+            "Altered Sight"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "cosmologySpellTwo",
+        "names": [
+            "Truth of Time"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "cosmologySpellThree",
+        "names": [
+            "Weal and Woe"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "cosmologySpellFour",
+        "names": [
+            "Ice and Fire"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "cosmologySpellFive",
+        "names": [
+            "Cosmic Scales"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "cosmologySpellSix",
+        "names": [
+            "Thunder and Lightning"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "divinationSpellOne",
+        "names": [
+            "Foresight"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "divinationSpellTwo",
+        "names": [
+            "Immortal’s Bane"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "divinationSpellThree",
+        "names": [
+            "The Stars Align"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "divinationSpellFour",
+        "names": [
+            "Fate’s Judgement"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "divinationSpellFive",
+        "names": [
+            "Augury of Triumph"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "divinationSpellSix",
+        "names": [
+            "Inescapable Doom"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "druidismSpellOne",
+        "names": [
+            "Fountain of Youth"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "druidismSpellTwo",
+        "names": [
+            "Entwining Roots"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "druidismSpellThree",
+        "names": [
+            "Veil of Mist"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "druidismSpellFour",
+        "names": [
+            "Shield of Thorns"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "druidismSpellFive",
+        "names": [
+            "Stone Skin"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "druidismSpellSix",
+        "names": [
+            "Mud Slide"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "evocationSpellOne",
+        "names": [
+            "Whispers of the Veil"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "evocationSpellTwo",
+        "names": [
+            "Danse Macabre"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "evocationSpellThree",
+        "names": [
+            "Chorus of the Damned"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "evocationSpellFour",
+        "names": [
+            "Touch of the Reaper"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "evocationSpellFive",
+        "names": [
+            "Spectral Blades"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "evocationSpellSix",
+        "names": [
+            "Soul Blight"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "occultismSpellOne",
+        "names": [
+            "The Devouring Dark"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "occultismSpellTwo",
+        "names": [
+            "Blood Curse"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "occultismSpellThree",
+        "names": [
+            "Hand of Glory"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "occultismSpellFour",
+        "names": [
+            "Pentagram of Pain"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "occultismSpellFive",
+        "names": [
+            "Umbral Majesty"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "occultismSpellSix",
+        "names": [
+            "The Grave Calls"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "pyromancySpellOne",
+        "names": [
+            "Fireball"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "pyromancySpellTwo",
+        "names": [
+            "Flaming Swords"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "pyromancySpellThree",
+        "names": [
+            "Dragon’s Roar"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "pyromancySpellFour",
+        "names": [
+            "Pyroclastic Flow"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "pyromancySpellFive",
+        "names": [
+            "Pillars of Fire"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "pyromancySpellSix",
+        "names": [
+            "Tidal Flame"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "shamanismSpellOne",
+        "names": [
+            "Swarm of Insects"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "shamanismSpellTwo",
+        "names": [
+            "Savage Fury"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "shamanismSpellThree",
+        "names": [
+            "Awaken the Beast"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "shamanismSpellFour",
+        "names": [
+            "Predator’s Instinct"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "shamanismSpellFive",
+        "names": [
+            "Wild Guardian"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "shamanismSpellSix",
+        "names": [
+            "Totemic Summon"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "thaumaturgySpellOne",
+        "names": [
+            "Smite the Unbeliever"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "thaumaturgySpellTwo",
+        "names": [
+            "Light of Faith"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "thaumaturgySpellThree",
+        "names": [
+            "Weight of Judgement"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "thaumaturgySpellFour",
+        "names": [
+            "Holy Affliction"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "thaumaturgySpellFive",
+        "names": [
+            "Wrath of God"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "thaumaturgySpellSix",
+        "names": [
+            "Rain of Fire"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "witchcraftSpellOne",
+        "names": [
+            "Mind Fog"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "witchcraftSpellTwo",
+        "names": [
+            "Mirror Image"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "witchcraftSpellThree",
+        "names": [
+            "Illusory Paths"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "witchcraftSpellFour",
+        "names": [
+            "Shrouded Steps"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "witchcraftSpellFive",
+        "names": [
+            "Clouded Sight"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "witchcraftSpellSix",
+        "names": [
+            "Cauldron’s Curse"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "spearOfInfinity",
+        "names": [
+            "Spear of Infinity",
+            "Lancia dell’Infinito",
+            "Lanza del Infinito"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "lifeFindsAWay",
+        "names": [
+            "Life Finds a Way",
+            "MISSING"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "arise",
+        "names": [
+            "Arise!",
+            "Lève-toi et marche !",
+            "¡Alzaos!"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "hellfire",
+        "names": [
+            "Hellfire",
+            "Feu démoniaque",
+            "Fuego Infernal"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "favourOfMeladys",
+        "names": [
+            "Favour of Meladys",
+            "Grâce de Meladys",
+            "Favor de Meladys"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "forestEmbrace",
+        "names": [
+            "Forest Embrace",
+            "Étreinte de la forêt",
+            "Abrazo del Bosque"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "childrenOfUmi",
+        "names": [
+            "Children of Umi",
+            "Enfants d’Oumi",
+            "Hijos de Umi"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "curseOfThePhantomQueen",
+        "names": [
+            "Curse of the Phantom Queen",
+            "Anathème de la Reine fantôme",
+            "Maledizione della Regina Fantasma",
+            "Maldición de la Reina Fantasma"
+        ],
+        "type": "Spell"
+    },
+    {
+        "id": "greatWeapon",
+        "names": [
+            "Great Weapon"
+        ],
+        "type": "Melee Weapons"
+    },
+    {
+        "id": "gwAndElvenFinesse",
+        "names": [
+            "Great Weapon and Elven Finesse"
+        ],
+        "type": "Melee Weapons"
+    },
+    {
+        "id": "halberd",
+        "names": [
+            "Halberd",
+            "Hallebarde",
+            "Alabarda"
+        ],
+        "type": "Melee Weapons"
+    },
+    {
+        "id": "halberdAndShield",
+        "names": [
+            "Halberd and Shield"
+        ],
+        "type": "Melee Weapons"
+    },
+    {
+        "id": "lance",
+        "names": [
+            "Lance",
+            "Lance de cavalerie",
+            "Lancia Pesante",
+            "Lanza de Caballería"
+        ],
+        "type": "Melee Weapons"
+    },
+    {
+        "id": "lanceAndShield",
+        "names": [
+            "Lance and Shield"
+        ],
+        "type": "Melee Weapons"
+    },
+    {
+        "id": "lightLance",
+        "names": [
+            "Light Lance"
+        ],
+        "type": "Melee Weapons"
+    },
+    {
+        "id": "pairedWeapons",
+        "names": [
+            "Paired Weapons"
+        ],
+        "type": "Melee Weapons"
+    },
+    {
+        "id": "spear",
+        "names": [
+            "Spear",
+            "Lance",
+            "Picca",
+            "Lanza"
+        ],
+        "type": "Melee Weapons"
+    },
+    {
+        "id": "spearAndShield",
+        "names": [
+            "Spear and Shield"
+        ],
+        "type": "Melee Weapons"
+    },
+    {
+        "id": "beastAxe",
+        "names": [
+            "Beast Axe",
+            "Hache bestiale",
+            "Ascia Bestiale",
+            "Hacha Bestial"
+        ],
+        "type": "Melee Weapons"
+    },
+    {
+        "id": "cavalryPick",
+        "names": [
+            "Cavalry Pick",
+            "Marteau d’armes",
+            "Pico de Caballería"
+        ],
+        "type": "Melee Weapons"
+    },
+    {
+        "id": "infernalWeapon",
+        "names": [
+            "Infernal Weapon",
+            "Arme infernale",
+            "Arma Infernal"
+        ],
+        "type": "Melee Weapons"
+    },
+    {
+        "id": "bastardSword",
+        "names": [
+            "Bastard Sword"
+        ],
+        "type": "Melee Weapons"
+    },
+    {
+        "id": "giantClub",
+        "names": [
+            "Giant Club",
+            "Massue géante",
+            "Porra de Gigante"
+        ],
+        "type": "Melee Weapons"
+    },
+    {
+        "id": "ironFist",
+        "names": [
+            "Iron Fist",
+            "Poing de fer",
+            "Puño de Hierro"
+        ],
+        "type": "Melee Weapons"
+    },
+    {
+        "id": "poisonedSpearAndShield",
+        "names": [
+            "Poisoned Spear and Shield"
+        ],
+        "type": "Melee Weapons"
+    },
+    {
+        "id": "toothAndClaw",
+        "names": [
+            "Tooth and Claw",
+            "Griffe et crocs",
+            "Diente y Garra"
+        ],
+        "type": "Melee Weapons"
+    },
+    {
+        "id": "sylvanBlades",
+        "names": [
+            "Sylvan Blades"
+        ],
+        "type": "Melee Weapons"
+    },
+    {
+        "id": "gladiusAndWeaponMaster",
+        "names": [
+            "Gladius and Weapon Master"
+        ],
+        "type": "Melee Weapons"
+    },
+    {
+        "id": "bow",
+        "names": [
+            "Bow",
+            "Arc#1~(#1)",
+            "Arco#1~(#1)"
+        ],
+        "type": "Shooting Weapons"
+    },
+    {
+        "id": "crossbow",
+        "names": [
+            "Crossbow",
+            "Arbalète#1~(#1)",
+            "Balestra#1~(#1)",
+            "Ballesta#1~(#1)"
+        ],
+        "type": "Shooting Weapons"
+    },
+    {
+        "id": "handgun",
+        "names": [
+            "Handgun",
+            "Arquebuse#1~(#1)",
+            "Archibugio#1~(#1)",
+            "Arcabuz#1~(#1)"
+        ],
+        "type": "Shooting Weapons"
+    },
+    {
+        "id": "longbow",
+        "names": [
+            "Longbow",
+            "Arc long#1~(#1)",
+            "Arco Lungo#1~(#1)",
+            "Arco Largo#1~(#1)"
+        ],
+        "type": "Shooting Weapons"
+    },
+    {
+        "id": "pistol",
+        "names": [
+            "Pistol",
+            "Pistolet#1~(#1)",
+            "Pistola#1~(#1)"
+        ],
+        "type": "Shooting Weapons"
+    },
+    {
+        "id": "throwingWeapons",
+        "names": [
+            "Throwing Weapons"
+        ],
+        "type": "Shooting Weapons"
+    },
+    {
+        "id": "breathAttack",
+        "names": [
+            "Breath Attack"
+        ],
+        "type": "Shooting Weapons"
+    },
+    {
+        "id": "darkFire",
+        "names": [
+            "Dark Fire"
+        ],
+        "type": "Shooting Weapons"
+    },
+    {
+        "id": "repeaterCrossbow",
+        "names": [
+            "Repeater Crossbow",
+            "Arbalète à répétition",
+            "Balestra a Ripetizione",
+            "Ballesta de Repetición"
+        ],
+        "type": "Shooting Weapons"
+    },
+    {
+        "id": "repeaterHandbow",
+        "names": [
+            "Repeater Handbow"
+        ],
+        "type": "Shooting Weapons"
+    },
+    {
+        "id": "repeaterHandbowAndPoisonAttacks",
+        "names": [
+            "Repeater Handbow and Poison Attacks (Shooting)",
+            "(#1) ()"
+        ],
+        "type": "Shooting Weapons"
+    },
+    {
+        "id": "forgeRepeater",
+        "names": [
+            "Forge Repeater",
+            "Mitrailleuse des forges",
+            "Fucile a Ripetizione",
+            "Repetidor de Forja"
+        ],
+        "type": "Shooting Weapons"
+    },
+    {
+        "id": "guildCraftedHandgun",
+        "names": [
+            "Guild-Crafted Handgun",
+            "Arquebuse de guilde",
+            "Archibugio della Gilda",
+            "Arcabuz Forjado del Gremio"
+        ],
+        "type": "Shooting Weapons"
+    },
+    {
+        "id": "wyrmslayerRocket",
+        "names": [
+            "Wyrm-Slayer Rocket",
+            "Roquettes dracocides",
+            "Razzo Squarta-Dragoni",
+            "Cohete Matadragones"
+        ],
+        "type": "Shooting Weapons"
+    },
+    {
+        "id": "crossbowAndGreatWeapon",
+        "names": [
+            "Crossbow and Great Weapon"
+        ],
+        "type": "Shooting Weapons"
+    },
+    {
+        "id": "repeaterPistol",
+        "names": [
+            "Repeater Pistol",
+            "Pistolet à répétition",
+            "Pistola Repetidora"
+        ],
+        "type": "Shooting Weapons"
+    },
+    {
+        "id": "repeaterGun",
+        "names": [
+            "Repeater Gun",
+            "Arquebuse à répétition",
+            "Rifle de Repetición"
+        ],
+        "type": "Shooting Weapons"
+    },
+    {
+        "id": "braceOfPistols",
+        "names": [
+            "Brace of Pistols",
+            "Paire de pistolets",
+            "Ristra de Pistolas"
+        ],
+        "type": "Shooting Weapons"
+    },
+    {
+        "id": "braceOfPistolsAndFireOnImpact",
+        "names": [
+            "Brace of Pistols and Fire on Impact!",
+            "~(#1) et",
+            "~(#1) y"
+        ],
+        "type": "Shooting Weapons"
+    },
+    {
+        "id": "longRifle",
+        "names": [
+            "Long Rifle",
+            "Fusil long",
+            "Rifle Largo"
+        ],
+        "type": "Shooting Weapons"
+    },
+    {
+        "id": "blunderbuss",
+        "names": [
+            "Blunderbuss",
+            "Tromblon",
+            "Trabuco"
+        ],
+        "type": "Shooting Weapons"
+    },
+    {
+        "id": "flintlockAxe",
+        "names": [
+            "Flintlock Axe",
+            "Hache-mousquet",
+            "Hacha de Pedernal"
+        ],
+        "type": "Shooting Weapons"
+    },
+    {
+        "id": "pistolAndSpear",
+        "names": [
+            "Pistol and Spear",
+            "~(#1) et",
+            "~(#1) y"
+        ],
+        "type": "Shooting Weapons"
+    },
+    {
+        "id": "ogreCrossbow",
+        "names": [
+            "Ogre Crossbow",
+            "Arbalète ogre",
+            "Ballesta Ogra"
+        ],
+        "type": "Shooting Weapons"
+    },
+    {
+        "id": "huntingSpear",
+        "names": [
+            "Hunting Spear",
+            "Lance de chasse",
+            "Lanza de Caza"
+        ],
+        "type": "Shooting Weapons"
+    },
+    {
+        "id": "braceOfOgrePistols",
+        "names": [
+            "Brace of Ogre Pistols",
+            "Paire de pistolets ogres",
+            "MISSING",
+            "Ristra de Pistolas Ogras"
+        ],
+        "type": "Shooting Weapons"
+    },
+    {
+        "id": "poisonedJavelin",
+        "names": [
+            "Poisoned Javelin",
+            "Javeline empoisonnée",
+            "Jabalina Envenenada"
+        ],
+        "type": "Shooting Weapons"
+    },
+    {
+        "id": "magneticShortBow",
+        "names": [
+            "Magnetic Short Bow",
+            "Arc magnétique",
+            "Arco Corto Magnético"
+        ],
+        "type": "Shooting Weapons"
+    },
+    {
+        "id": "blowPipe",
+        "names": [
+            "Blowpipe"
+        ],
+        "type": "Shooting Weapons"
+    },
+    {
+        "id": "sylvanBow",
+        "names": [
+            "Sylvan Bow"
+        ],
+        "type": "Shooting Weapons"
+    },
+    {
+        "id": "greatAspisBow",
+        "names": [
+            "Great Aspis Bow"
+        ],
+        "type": "Shooting Weapons"
+    },
+    {
+        "id": "giantAspisBow",
+        "names": [
+            "Giant Aspis Bow",
+            "Arc aspic géant",
+            "Arco Aspis Gigante"
+        ],
+        "type": "Shooting Weapons"
+    },
+    {
+        "id": "aspisArrowsAndBow",
+        "names": [
+            "Aspis Arrows and Bow",
+            "et #1",
+            "MISSING"
+        ],
+        "type": "Shooting Weapons"
+    },
+    {
+        "id": "canisterLauncher",
+        "names": [
+            "Canister Launcher",
+            "Lance-grenades",
+            "Lanzador de Cartuchos"
+        ],
+        "type": "Shooting Weapons"
+    },
+    {
+        "id": "deepfireThrower",
+        "names": [
+            "Deepfire Thrower",
+            "Lance haut-feu",
+            "LanzaFuegoprofundo"
+        ],
+        "type": "Shooting Weapons"
+    },
+    {
+        "id": "rotaryGun",
+        "names": [
+            "Rotary Gun",
+            "Sulfrateuse",
+            "Cañón Giratorio"
+        ],
+        "type": "Shooting Weapons"
+    },
+    {
+        "id": "jezail",
+        "names": [
+            "Jezail",
+            "Jezzail"
+        ],
+        "type": "Shooting Weapons"
+    },
+    {
+        "id": "jezailAndShield",
+        "names": [
+            "Jezail and Shield",
+            "Jezzail~(#1) et Bouclier",
+            "Jezail~(#1) y"
+        ],
+        "type": "Shooting Weapons"
+    },
+    {
+        "id": "skinningLash",
+        "names": [
+            "Skinning Lash",
+            "Fouet écorcheur",
+            "Látigo Desollador"
+        ],
+        "type": "Shooting Weapons"
+    },
+    {
+        "id": "dwarfBallista",
+        "names": [
+            "Dwarf Ballista",
+            "Baliste naine",
+            "Balista Nanica",
+            "Balista Enana"
+        ],
+        "type": "Artillery Weapons"
+    },
+    {
+        "id": "dwarfCatapult",
+        "names": [
+            "Dwarf Catapult",
+            "Catapulte naine",
+            "Catapulta Nanica",
+            "Catapulta Enana"
+        ],
+        "type": "Artillery Weapons"
+    },
+    {
+        "id": "dwarfCannon",
+        "names": [
+            "Dwarf Cannon",
+            "Canon nain",
+            "Cannone Nanico",
+            "Cañón Enano"
+        ],
+        "type": "Artillery Weapons"
+    },
+    {
+        "id": "flameCannon",
+        "names": [
+            "Flame Cannon",
+            "Canon à flammes",
+            "Cannone Fiammeggiante",
+            "Cañón Lanzallamas"
+        ],
+        "type": "Artillery Weapons"
+    },
+    {
+        "id": "organGun",
+        "names": [
+            "Organ Gun",
+            "Canon-orgue",
+            "Cannone Organo",
+            "Cañón Órgano"
+        ],
+        "type": "Artillery Weapons"
+    },
+    {
+        "id": "volleyGun",
+        "names": [
+            "Imperial Volley Gun"
+        ],
+        "type": "Artillery Weapons"
+    },
+    {
+        "id": "imperialCannon",
+        "names": [
+            "Imperial Cannon",
+            "Canon impérial",
+            "Cañón Imperial"
+        ],
+        "type": "Artillery Weapons"
+    },
+    {
+        "id": "imperialRocketeer",
+        "names": [
+            "Imperial Rocketeer",
+            "Lance-fusées impérial",
+            "Lanzacohetes Imperial"
+        ],
+        "type": "Artillery Weapons"
+    },
+    {
+        "id": "mortar",
+        "names": [
+            "Imperial Mortar",
+            "Mortier impérial",
+            "Mortero Imperial"
+        ],
+        "type": "Artillery Weapons"
+    },
+    {
+        "id": "naphthaThrower",
+        "names": [
+            "Naphtha Thrower",
+            "Lance-naphta",
+            "Lanzador de Nafta"
+        ],
+        "type": "Artillery Weapons"
+    },
+    {
+        "id": "rocketBattery",
+        "names": [
+            "Rocket Battery",
+            "Batterie lance-roquettes",
+            "Batería de Cohetes"
+        ],
+        "type": "Artillery Weapons"
+    },
+    {
+        "id": "titanMortar",
+        "names": [
+            "Titan Mortar",
+            "Mortier titan",
+            "Mortero Titán"
+        ],
+        "type": "Artillery Weapons"
+    },
+    {
+        "id": "trebuchetAndTrebuchetHeightChange",
+        "names": [
+            "Trebuchet (Height is changed to 3)"
+        ],
+        "type": "Artillery Weapons"
+    },
+    {
+        "id": "trebuchet",
+        "names": [
+            "Trebuchet"
+        ],
+        "type": "Artillery Weapons"
+    },
+    {
+        "id": "scorpion",
+        "names": [
+            "Scorpion"
+        ],
+        "type": "Artillery Weapons"
+    },
+    {
+        "id": "splatterer",
+        "names": [
+            "Splatterer",
+            "Écrabouilleur",
+            "Salpicador"
+        ],
+        "type": "Artillery Weapons"
+    },
+    {
+        "id": "gitLauncher",
+        "names": [
+            "Git Launcher",
+            "Lance-kamikaze",
+            "Lanzagoblins"
+        ],
+        "type": "Artillery Weapons"
+    },
+    {
+        "id": "skewerer",
+        "names": [
+            "Skewerer",
+            "Embrocheur",
+            "Ensartador"
+        ],
+        "type": "Artillery Weapons"
+    },
+    {
+        "id": "rakachitMaussRifle",
+        "names": [
+            "Rakachit Mauss Rifle",
+            "Magnétocanon Mauss de la Maison Rakatchitt",
+            "Rifle Mauss Rakachit"
+        ],
+        "type": "Artillery Weapons"
+    },
+    {
+        "id": "skorchitOrdnance",
+        "names": [
+            "Skorchit Ordnance",
+            "Pyromortier de la Maison Skortchitt",
+            "Artillería Skorchit"
+        ],
+        "type": "Artillery Weapons"
+    },
+    {
+        "id": "standardBearer",
+        "names": [
+            "Standard Bearer"
+        ],
+        "type": "Command Group"
+    },
+    {
+        "id": "musician",
+        "names": [
+            "Musician",
+            "Musicien",
+            "Musico",
+            "Músico"
+        ],
+        "type": "Command Group"
+    },
+    {
+        "id": "knightBanneret",
+        "names": [
+            "Knight Banneret"
+        ],
+        "type": "Command Group"
+    },
+    {
+        "id": "general",
+        "names": [
+            "General",
+            "Général",
+            "Generale"
+        ],
+        "type": "Leadership"
+    },
+    {
+        "id": "battleStandardBearer",
+        "names": [
+            "Battle Standard Bearer"
+        ],
+        "type": "Leadership"
+    },
+    {
+        "id": "captain",
+        "names": [
+            "Captain",
+            "Capitaine",
+            "Capitano",
+            "Capitán"
+        ],
+        "type": "Leadership"
+    },
+    {
+        "id": "captainAndAttached",
+        "names": [
+            "Captain and Assigned"
+        ],
+        "type": "Leadership"
+    },
+    {
+        "id": "solitary",
+        "names": [
+            "Solitary",
+            "Solitaire",
+            "Solitario"
+        ],
+        "type": "Leadership"
+    },
+    {
+        "id": "marshalGeneral",
+        "names": [
+            "General, Imperial Authority and +1 Dis",
+            ", , et +1~",
+            ", , y +1~"
+        ],
+        "type": "Leadership"
+    },
+    {
+        "id": "bsbAndImperialAuthority",
+        "names": [
+            "Battle Standard Bearer and Imperial Authority"
+        ],
+        "type": "Leadership"
+    },
+    {
+        "id": "generalAndTheDeadArise",
+        "names": [
+            "General and The Dead Arise"
+        ],
+        "type": "Leadership"
+    },
+    {
+        "id": "exclusive",
+        "names": [
+            "Exclusive",
+            "Exclusif#1~(#1)",
+            "Esclusivo#1~(#1)",
+            "Exclusivo#1~(#1)"
+        ],
+        "type": "Leadership"
+    },
+    {
+        "id": "generalWildheart",
+        "names": [
+            "General, Disciplined and Wildheart"
+        ],
+        "type": "Leadership"
+    },
+    {
+        "id": "lightTroops",
+        "names": [
+            "Light Troops"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "raidingChariotMount",
+        "names": [
+            "Raiding Chariot"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "razortuskChariot",
+        "names": [
+            "Razortusk Chariot",
+            "Char à sanglebroche",
+            "Carro Zannaguzza",
+            "Carro de Colmillos Destripadores"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "elvenHorse",
+        "names": [
+            "Elven Horse",
+            "Coursier elfique",
+            "Cavallo Elfico",
+            "Corcel Élfico"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "raptor",
+        "names": [
+            "Raptor"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "blackmanePegasusMount",
+        "names": [
+            "Blackmane Pegasus"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "raptorChariot",
+        "names": [
+            "Raptor Chariot",
+            "Char à raptors",
+            "Carro dei Raptor",
+            "Carro de Ráptors"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "manticoreMount",
+        "names": [
+            "Manticore"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "imperiousDragonMount",
+        "names": [
+            "Imperious Dragon"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "shieldBearers",
+        "names": [
+            "Shield Bearers",
+            "Porteurs de bouclier",
+            "MISSING",
+            "Portatori dello scudo",
+            "Porteadores de Escudo"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "warThroneMount",
+        "names": [
+            "War Throne"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "darkPulpit",
+        "names": [
+            "Dark Pulpit",
+            "Pulpito Oscuro",
+            "Púlpito Oscuro"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "hellsteed",
+        "names": [
+            "Hellsteed",
+            "Monture infernale",
+            "Destriero Infernale",
+            "Córcel Infernal",
+            "Corcel Infernal"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "burningWheel",
+        "names": [
+            "Burning Wheel",
+            "Ruota Ardente",
+            "Disco Ardiente"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "greatBeastOfProphecyMount",
+        "names": [
+            "Great Beast of Prophecy"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "throneOfOverwhelmingSplendourMount",
+        "names": [
+            "Throne of Overwhelming Splendour"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "strixianSpirit",
+        "names": [
+            "Strixian Spirit",
+            "Spirito di Strige",
+            "Espíritu de Estirge"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "horse",
+        "names": [
+            "Horse",
+            "Cheval",
+            "Caballo"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "pegasusMount",
+        "names": [
+            "Riding Pegasus"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "youngGriffon",
+        "names": [
+            "Young Griffon",
+            "Jeune griffon",
+            "Grifo Joven"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "greatGriffonMount",
+        "names": [
+            "Great Griffon"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "commandingDragonMount",
+        "names": [
+            "Commanding Dragon"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "altarOfBattle",
+        "names": [
+            "Altar of Battle",
+            "Autel de bataille",
+            "Altar de Batalla"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "arcaneEngine",
+        "names": [
+            "Arcane Engine",
+            "Machine cabalistique",
+            "Máquina Arcana"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "elvenHorse",
+        "names": [
+            "Elven Horse",
+            "Coursier elfique",
+            "Cavallo Elfico",
+            "Corcel Élfico"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "giantEagle",
+        "names": [
+            "Giant Eagle",
+            "Grand aigle",
+            "Águila Gigante"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "griffon",
+        "names": [
+            "Griffon",
+            "Grifo"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "skySloop",
+        "names": [
+            "Sky Sloop",
+            "Cotre aérien",
+            "Balandra del Cielo"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "reaverChariotMount",
+        "names": [
+            "Reaver Chariot"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "lionChariot",
+        "names": [
+            "Lion Chariot",
+            "Char à lions",
+            "Carro de Leones"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "regalDragon",
+        "names": [
+            "Regal Dragon",
+            "Dragon royal",
+            "Dragón Regio"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "ancientDragon",
+        "names": [
+            "Ancient Dragon",
+            "Dragon des âges",
+            "Dragón Ancestral"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "seatOfAuthorityMount",
+        "names": [
+            "Seat of Authority"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "lightTroopsLugarMULTILINE",
+        "names": [
+            "Light Troops, Ghost Step, Cha 4\" and Mob 6\"",
+            ", , ~4 and ~6",
+            "MISSING"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "vassalSteed",
+        "names": [
+            "Steppe Steed",
+            "Monture des steppes",
+            "Corcel de la Estepa"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "kadimChariotMount",
+        "names": [
+            "Kadim Chariot"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "bullOfShamutMount",
+        "names": [
+            "Bull of Shamut"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "greatBullOfShamutMount",
+        "names": [
+            "Great Bull of Shamut"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "infernalBastionMount",
+        "names": [
+            "Infernal Bastion"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "destrier",
+        "names": [
+            "Destrier"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "heraldicSteed",
+        "names": [
+            "Heraldic Steed"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "reveredUnicorn",
+        "names": [
+            "Revered Unicorn"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "pegasusCharger",
+        "names": [
+            "Pegasus Charger"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "hippogriff",
+        "names": [
+            "Hippogriff"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "feySteed",
+        "names": [
+            "Fey Steed"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "lightTroopsAndHandandaHalf",
+        "names": [
+            "Light Troops and Hand-and-a-Half"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "grunter",
+        "names": [
+            "Grunter",
+            "Grognar",
+            "Cinghiale",
+            "Gruñidor"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "grunterChariotMount",
+        "names": [
+            "Grunter Chariot"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "wyvern",
+        "names": [
+            "Wyvern",
+            "Vouivre",
+            "Guiverno"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "beastie",
+        "names": [
+            "Beastie",
+            "Bestiole",
+            "Bestezuela"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "beastieChariot",
+        "names": [
+            "Beastie Chariot",
+            "Char à bestioles",
+            "Carro de Bestezuelas"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "petMonster",
+        "names": [
+            "Pet Monster",
+            "Animal becteur",
+            "Monstruo Mascota"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "gargantula",
+        "names": [
+            "Gargantula",
+            "Gargántula"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "tusker",
+        "names": [
+            "Tusker",
+            "Lonchodonte",
+            "Colmillo Salvaje"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "rockAurochs",
+        "names": [
+            "Rock Aurochs",
+            "Auroch de pierre",
+            "Uro de Piedra"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "lightTroopsAndCloselyGuarded",
+        "names": [
+            "Light Troops and Closely Guarded"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "anurarchWardensMount",
+        "names": [
+            "Anurarch Wardens"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "saurianRaptor",
+        "names": [
+            "Saurian Raptor",
+            "Raptor saurien",
+            "Raptor Saurio"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "mountainPteradon",
+        "names": [
+            "Mountain Pteradon",
+            "Ptéradon des montagnes",
+            "Pteradon de Montaña"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "pouakaiSkyTyrant",
+        "names": [
+            "Pouakai Sky Tyrant",
+            "Tyran céleste Pohuakaï",
+            "Tirano del Cielo Pouakai"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "taurosaur",
+        "names": [
+            "Taurosaur",
+            "Taurosaure",
+            "Taurosaurio"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "alphaCarnosaur",
+        "names": [
+            "Alpha Carnosaur",
+            "Carnosaure alpha",
+            "Carnosaurio Alfa"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "elvenHorse",
+        "names": [
+            "Elven Horse",
+            "Coursier elfique",
+            "Cavallo Elfico",
+            "Corcel Élfico"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "greatElk",
+        "names": [
+            "Great Elk"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "sylvanUnicorn",
+        "names": [
+            "Sylvan Unicorn"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "forestEagle",
+        "names": [
+            "Forest Eagle"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "forestDragon",
+        "names": [
+            "Forest Dragon"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "skeletalHorse",
+        "names": [
+            "Skeletal Horse",
+            "Cheval squelette",
+            "MISSING",
+            "Córcel Esquelético"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "skeletonChariotMount",
+        "names": [
+            "Skeleton Chariot"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "amuut",
+        "names": [
+            "Amuut"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "arkOfAgesMount",
+        "names": [
+            "Ark of Ages"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "shaGuardian",
+        "names": [
+            "Sha Guardian",
+            "Gardien Sha",
+            "Guardián Sha"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "skeletalSteed",
+        "names": [
+            "Skeletal Steed",
+            "Monture squelette",
+            "Corcel Esquelético"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "spectralSteed",
+        "names": [
+            "Spectral Steed",
+            "Monture spectrale",
+            "Corcel Espectral"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "cadaverWagon",
+        "names": [
+            "Cadaver Wagon",
+            "Charrette à cadavres",
+            "Carro de Cadáveres"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "courtOfTheDamned",
+        "names": [
+            "Court of the Damned",
+            "Cour des damnés",
+            "Corte de los Condenados"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "shriekingHorror",
+        "names": [
+            "Shrieking Horror",
+            "Terreur hurlante",
+            "Horror Aullante"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "monstrousRevenant",
+        "names": [
+            "Monstrous Revenant",
+            "Revenant monstrueux",
+            "Espectro Monstruoso"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "zombieDragon",
+        "names": [
+            "Zombie Dragon",
+            "Dragon zombie",
+            "Dragón Zombi"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "colossalZombieDragon",
+        "names": [
+            "Colossal Zombie Dragon",
+            "Dragon zombie colossal",
+            "Dragón Zombi Colosal"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "senatorialLitterMount",
+        "names": [
+            "Senatorial Litter"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "praetorianBrute",
+        "names": [
+            "Praetorian Brute",
+            "Brute prétorienne",
+            "Bruto Pretoriano"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "triumphalPlatformMount",
+        "names": [
+            "Triumphal Platform"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "sacredPlatformMount",
+        "names": [
+            "Sacred Platform"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "blackSteed",
+        "names": [
+            "Black Steed",
+            "Sombre destrier",
+            "Corcel Negro"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "shadowChaser",
+        "names": [
+            "Shadow Chaser",
+            "Ombre chasseresse",
+            "Cazasombras"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "scythedSkywheel",
+        "names": [
+            "Scythed Skywheel",
+            "Roue céleste",
+            "Disco de Cuchillas"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "warDais",
+        "names": [
+            "War Dais",
+            "Palanquin de guerre",
+            "Estrado de Guerra"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "darkChariotMount",
+        "names": [
+            "Dark Chariot"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "battleshrine",
+        "names": [
+            "Battleshrine",
+            "Autel de guerre",
+            "Capilla de Batalla"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "karkadan",
+        "names": [
+            "Karkadan"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "chimera",
+        "names": [
+            "Chimera",
+            "Chimère",
+            "Quimera"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "wastelandBehemoth",
+        "names": [
+            "Wasteland Behemoth",
+            "Béhémoth des Désolations",
+            "Behemoth del Páramo"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "wastelandDragon",
+        "names": [
+            "Wasteland Dragon",
+            "Dragon des Désolations",
+            "Dragón del Páramo"
+        ],
+        "type": "Mount"
+    },
+    {
+        "id": "gnarledHideTotem",
+        "names": [
+            "Gnarled Hide Totem",
+            "Totem de la Peau noueuse",
+            "Totem Pelle Contorta",
+            "Tótem de Pellejo Retorcido"
+        ],
+        "type": "Totems",
+        "army": "BH"
+    },
+    {
+        "id": "bloodedHornTotem",
+        "names": [
+            "Blooded Horn Totem",
+            "Totem de la Corne ensanglantée",
+            "Totem Corno Insanguinato",
+            "Tótem de Cuerno Ensangrentado"
+        ],
+        "type": "Totems",
+        "army": "BH"
+    },
+    {
+        "id": "cloudedEyeTotem",
+        "names": [
+            "Clouded Eye Totem",
+            "Totem de l’Œil embué",
+            "Totem Occhio Offuscato",
+            "Tótem de Ojo Nublado"
+        ],
+        "type": "Totems",
+        "army": "BH"
+    },
+    {
+        "id": "blackWingTotem",
+        "names": [
+            "Black Wing Totem",
+            "Totem de l’Aile noire",
+            "Totem Ala Nera",
+            "Tótem de Ala Negra"
+        ],
+        "type": "Totems",
+        "army": "BH"
+    },
+    {
+        "id": "totemBearer",
+        "names": [
+            "Totem Bearer",
+            "Porteur de totem",
+            "Portatore del Totem",
+            "Portador de Tótem"
+        ],
+        "type": "Totem Bearer",
+        "army": "BH"
+    },
+    {
+        "id": "greaterTotemBearer",
+        "names": [
+            "Greater Totem Bearer",
+            "Porteur de Grand totem",
+            "Portatore di Totem Supremo",
+            "Portador de Gran Tótem"
+        ],
+        "type": "Totem Bearer",
+        "army": "BH"
+    },
+    {
+        "id": "runeOfRevocation",
+        "names": [
+            "Rune of Revocation",
+            "Rune de révocation",
+            "Runa dell’Annullamento",
+            "R. Anul."
+        ],
+        "type": "Battle Runes",
+        "army": "DH"
+    },
+    {
+        "id": "runeOfReckoning",
+        "names": [
+            "Rune of Reckoning",
+            "Rune de jugement",
+            "Runa della Resa dei Conti",
+            "R. Ajust."
+        ],
+        "type": "Battle Runes",
+        "army": "DH"
+    },
+    {
+        "id": "runeOfOaths",
+        "names": [
+            "Rune of Oaths",
+            "Rune de serment",
+            "Runa dei Giuramenti",
+            "R. Juram."
+        ],
+        "type": "Battle Runes",
+        "army": "DH"
+    },
+    {
+        "id": "runeOfResolve",
+        "names": [
+            "Rune of Resolve",
+            "Rune de résolution",
+            "Runa della Risolutezza",
+            "R. Resol."
+        ],
+        "type": "Battle Runes",
+        "army": "DH"
+    },
+    {
+        "id": "runeOfGleaming",
+        "names": [
+            "Rune of Gleaming",
+            "Rune de brillance",
+            "Runa dello Scintillio",
+            "R. Dest."
+        ],
+        "type": "Battle Runes",
+        "army": "DH"
+    },
+    {
+        "id": "runeOfResilience",
+        "names": [
+            "Rune of Resilience",
+            "Rune de résilience",
+            "Runa della Resilienza",
+            "R. Res."
+        ],
+        "type": "Battle Runes",
+        "army": "DH"
+    },
+    {
+        "id": "kaleidoscopicFlesh",
+        "names": [
+            "Kaleidoscopic Flesh",
+            "Pelle Caleidoscopica",
+            "Carne Caleidoscópica"
+        ],
+        "type": "Manifestations",
+        "deity": "Father Chaos",
+        "army": "DL"
+    },
+    {
+        "id": "hellishLarynx",
+        "names": [
+            "Hellish Larynx",
+            "Laringe Infernale",
+            "Laringe Infernal"
+        ],
+        "type": "Manifestations",
+        "deity": "Father Chaos",
+        "army": "DL"
+    },
+    {
+        "id": "markOfTheEternalChampion",
+        "names": [
+            "Mark of the Eternal Champion",
+            "Marchio del Campione Eterno",
+            "Marca del Campeón Eterno"
+        ],
+        "type": "Manifestations",
+        "deity": "Father Chaos",
+        "army": "DL"
+    },
+    {
+        "id": "mirroredScales",
+        "names": [
+            "Mirror Scales",
+            "Scaglie A Specchio",
+            "Escamas Espejo"
+        ],
+        "type": "Manifestations",
+        "deity": "Father Chaos",
+        "army": "DL"
+    },
+    {
+        "id": "tramplingHooves",
+        "names": [
+            "Trampling Hooves",
+            "Zoccoli Che Calpestano",
+            "Pezuñas de Pisotones"
+        ],
+        "type": "Manifestations",
+        "deity": "Father Chaos",
+        "army": "DL"
+    },
+    {
+        "id": "centipedeLegs",
+        "names": [
+            "Centipede Legs",
+            "Zampe del Centipede",
+            "Patas de Ciempiés"
+        ],
+        "type": "Manifestations",
+        "deity": "Father Chaos",
+        "army": "DL"
+    },
+    {
+        "id": "hammerHand",
+        "names": [
+            "Hammer Hand",
+            "Mano A Martello",
+            "Mano de Martillo"
+        ],
+        "type": "Manifestations",
+        "deity": "Father Chaos",
+        "army": "DL"
+    },
+    {
+        "id": "brimstoneSecretions",
+        "names": [
+            "Brimstone Secretions",
+            "Secrezioni Sulfuree",
+            "Secreciones de Azufre"
+        ],
+        "type": "Manifestations",
+        "deity": "Father Chaos",
+        "army": "DL"
+    },
+    {
+        "id": "chitinousScales",
+        "names": [
+            "Chitinous Scales",
+            "Scaglie Chitinose",
+            "Escamas Quitinosas"
+        ],
+        "type": "Manifestations",
+        "deity": "Father Chaos",
+        "army": "DL"
+    },
+    {
+        "id": "darkHide",
+        "names": [
+            "Dark Hide",
+            "Velloscuro",
+            "Piel Oscura"
+        ],
+        "type": "Manifestations",
+        "deity": "Father Chaos",
+        "army": "DL"
+    },
+    {
+        "id": "hellCanWait",
+        "names": [
+            "Hell Can Wait",
+            "L’Inferno Può Attendere",
+            "El Infierno Puede Esperar"
+        ],
+        "type": "Manifestations",
+        "deity": "Father Chaos",
+        "army": "DL"
+    },
+    {
+        "id": "chargedTendrils",
+        "names": [
+            "Charged Tendrils",
+            "Viticci Elettrificati",
+            "Zarcillos Cargados"
+        ],
+        "type": "Manifestations",
+        "deity": "Envy",
+        "army": "DL"
+    },
+    {
+        "id": "piercingSpike",
+        "names": [
+            "Piercing Spike",
+            "Punta Penetrante",
+            "Espiga Perforadora"
+        ],
+        "type": "Manifestations",
+        "deity": "Envy",
+        "army": "DL"
+    },
+    {
+        "id": "venomSacs",
+        "names": [
+            "Venom Sacs",
+            "Sacche di Veleno",
+            "Sacos de Veneno"
+        ],
+        "type": "Manifestations",
+        "deity": "Envy",
+        "army": "DL"
+    },
+    {
+        "id": "digestiveVomit",
+        "names": [
+            "Digestive Vomit",
+            "Vomito Digestivo",
+            "Vómito Digestivo"
+        ],
+        "type": "Manifestations",
+        "deity": "Gluttony",
+        "army": "DL"
+    },
+    {
+        "id": "unhingingJaw",
+        "names": [
+            "Unhinging Jaw",
+            "Mascella Snodabile",
+            "Mandíbula Desencajada"
+        ],
+        "type": "Manifestations",
+        "deity": "Gluttony",
+        "army": "DL"
+    },
+    {
+        "id": "unholyAppetite",
+        "names": [
+            "Unholy Appetite",
+            "Appétence impie",
+            "Empio Appetito",
+            "Apetito Impío"
+        ],
+        "type": "Manifestations",
+        "deity": "Gluttony",
+        "army": "DL"
+    },
+    {
+        "id": "smotheringCoils",
+        "names": [
+            "Smothering Coils",
+            "Spire Strangolatrici",
+            "Espirales Sofocantes"
+        ],
+        "type": "Manifestations",
+        "deity": "Greed",
+        "army": "DL"
+    },
+    {
+        "id": "clingingIchor",
+        "names": [
+            "Clinging Ichor",
+            "Icore Appiccicoso",
+            "Icor Aferrado"
+        ],
+        "type": "Manifestations",
+        "deity": "Greed",
+        "army": "DL"
+    },
+    {
+        "id": "segmentedShell",
+        "names": [
+            "Segmented Shell",
+            "Guscio Segmentato",
+            "Concha Segmentada"
+        ],
+        "type": "Manifestations",
+        "deity": "Greed",
+        "army": "DL"
+    },
+    {
+        "id": "hiddenKnives",
+        "names": [
+            "Hidden Knives",
+            "Coltelli Nascosti",
+            "Cuchillas Ocultas"
+        ],
+        "type": "Manifestations",
+        "deity": "Lust",
+        "army": "DL"
+    },
+    {
+        "id": "mesmerisingPlumage",
+        "names": [
+            "Mesmerising Plumage",
+            "Piumaggio Ipnotico",
+            "Plumaje Cautivador"
+        ],
+        "type": "Manifestations",
+        "deity": "Lust",
+        "army": "DL"
+    },
+    {
+        "id": "hotBlood",
+        "names": [
+            "Hot Blood",
+            "Sangue Caldo",
+            "Sangre Caliente"
+        ],
+        "type": "Manifestations",
+        "deity": "Lust",
+        "army": "DL"
+    },
+    {
+        "id": "goldenHelm",
+        "names": [
+            "Golden Helm",
+            "Heaume doré",
+            "Elmo Dorato",
+            "Yelmo Dorado"
+        ],
+        "type": "Manifestations",
+        "deity": "Pride",
+        "army": "DL"
+    },
+    {
+        "id": "bronzeBackbone",
+        "names": [
+            "Bronze Backbone",
+            "Spina Dorsale Bronzea",
+            "Espina Dorsal de Bronce"
+        ],
+        "type": "Manifestations",
+        "deity": "Pride",
+        "army": "DL"
+    },
+    {
+        "id": "hornsOfHubris",
+        "names": [
+            "Horns of Hubris",
+            "Corna della Tracotanza",
+            "Cuernos de Arrogancia"
+        ],
+        "type": "Manifestations",
+        "deity": "Pride",
+        "army": "DL"
+    },
+    {
+        "id": "torporousTendrils",
+        "names": [
+            "Torporous Tendrils",
+            "Viticci Intorpidenti",
+            "Zarcillos Tormentosos"
+        ],
+        "type": "Manifestations",
+        "deity": "Sloth",
+        "army": "DL"
+    },
+    {
+        "id": "sorcerousAntennae",
+        "names": [
+            "Sorcerous Antennae",
+            "Antenne Stregate",
+            "Antenas Hechiceras"
+        ],
+        "type": "Manifestations",
+        "deity": "Sloth",
+        "army": "DL"
+    },
+    {
+        "id": "allSeeingEye",
+        "names": [
+            "All-Seeing Eye",
+            "MISSING",
+            "El Ojo que todo lo Ve"
+        ],
+        "type": "Manifestations",
+        "deity": "Sloth",
+        "army": "DL"
+    },
+    {
+        "id": "curvedTusks",
+        "names": [
+            "Curved Tusks",
+            "Zanne Ricurve",
+            "Colmillos Curvos"
+        ],
+        "type": "Manifestations",
+        "deity": "Wrath",
+        "army": "DL"
+    },
+    {
+        "id": "whipcrackTail",
+        "names": [
+            "Whipcrack Tail",
+            "Coda Fustigatrice",
+            "Cola de Látigo"
+        ],
+        "type": "Manifestations",
+        "deity": "Wrath",
+        "army": "DL"
+    },
+    {
+        "id": "incendiaryIchor",
+        "names": [
+            "Incendiary Ichor",
+            "Icore Incendiario",
+            "Icor Incendiario"
+        ],
+        "type": "Manifestations",
+        "deity": "Wrath",
+        "army": "DL"
+    },
+    {
+        "id": "masterOfCanreigTower",
+        "names": [
+            "Master of Canreig Tower",
+            "Maître de la tour de Canrac",
+            "Maestro de la Torre de Canreig"
+        ],
+        "type": "Honour",
+        "army": "HE"
+    },
+    {
+        "id": "highWardenOfTheFlame",
+        "names": [
+            "High Warden of the Flame",
+            "Haut Protecteur de la Flamme",
+            "Alto Custodio de la Llama"
+        ],
+        "type": "Honour",
+        "army": "HE"
+    },
+    {
+        "id": "fleetOfficer",
+        "names": [
+            "Fleet Officer",
+            "Amiral",
+            "Oficial de la Flota"
+        ],
+        "type": "Honour",
+        "army": "HE"
+    },
+    {
+        "id": "queensCavalier",
+        "names": [
+            "Queen’s Cavalier",
+            "Cavalière de la Reine",
+            "Cavalier de la Reine",
+            "Caballero de la Reina"
+        ],
+        "type": "Honour",
+        "army": "HE"
+    },
+    {
+        "id": "royalHuntsman",
+        "names": [
+            "Royal Huntsman",
+            "Grand Veneur",
+            "Cazador Real"
+        ],
+        "type": "Honour",
+        "army": "HE"
+    },
+    {
+        "id": "grandmasterOfTheSword",
+        "names": [
+            "Grandmaster of the Sword",
+            "Grand Maître de l’épée",
+            "Gran Maestro de la Espada"
+        ],
+        "type": "Honour",
+        "army": "HE"
+    },
+    {
+        "id": "queensCompanion",
+        "names": [
+            "Queen’s Companion",
+            "Compagnon de la Reine",
+            "Compañero de la Reina"
+        ],
+        "type": "Honour",
+        "army": "HE"
+    },
+    {
+        "id": "asfadScholar",
+        "names": [
+            "Asfad Scholar",
+            "Érudit asfad",
+            "Érudit d’Asfada",
+            "Erudito Asfad"
+        ],
+        "type": "Honour",
+        "army": "HE"
+    },
+    {
+        "id": "orderOfTheFieryHeart",
+        "names": [
+            "Order of the Fiery Heart",
+            "Ordre du Cœur de feu",
+            "Orden del Corazón Ardiente"
+        ],
+        "type": "Honour",
+        "army": "HE"
+    },
+    {
+        "id": "prophetOfAshuruk",
+        "names": [
+            "Prophet of Ashuruk",
+            "Prophète d’Ashuruk",
+            "Profeta de Ashuruk"
+        ],
+        "type": "Deity"
+    },
+    {
+        "id": "prophetOfLugar",
+        "names": [
+            "Prophet of Lugar",
+            "Prophète de Lugar",
+            "Profeta de Lugar"
+        ],
+        "type": "Deity"
+    },
+    {
+        "id": "prophetOfNezibkesh",
+        "names": [
+            "Prophet of Nezibkesh",
+            "Prophète de Nezibkesh",
+            "Profeta de Nezibkesh"
+        ],
+        "type": "Deity"
+    },
+    {
+        "id": "prophetOfShamut",
+        "names": [
+            "Prophet of Shamut",
+            "Prophète de Shamut",
+            "Profeta de Shamut"
+        ],
+        "type": "Deity"
+    },
+    {
+        "id": "valour",
+        "names": [
+            "Valour"
+        ],
+        "type": "Knightly Principle"
+    },
+    {
+        "id": "justice",
+        "names": [
+            "Justice"
+        ],
+        "type": "Knightly Principle"
+    },
+    {
+        "id": "honour",
+        "names": [
+            "Honour",
+            "Honneur",
+            "Onore",
+            "Honor"
+        ],
+        "type": "Knightly Principle"
+    },
+    {
+        "id": "generosity",
+        "names": [
+            "Generosity"
+        ],
+        "type": "Knightly Principle"
+    },
+    {
+        "id": "forbearance",
+        "names": [
+            "Forbearance"
+        ],
+        "type": "Knightly Principle"
+    },
+    {
+        "id": "faith",
+        "names": [
+            "Faith"
+        ],
+        "type": "Knightly Principle"
+    },
+    {
+        "id": "excellence",
+        "names": [
+            "Excellence"
+        ],
+        "type": "Knightly Principle"
+    },
+    {
+        "id": "quin",
+        "names": [
+            "Quin"
+        ],
+        "type": "Heroic Traits"
+    },
+    {
+        "id": "minstrel",
+        "names": [
+            "Minstrel"
+        ],
+        "type": "Heroic Traits"
+    },
+    {
+        "id": "cleric",
+        "names": [
+            "Cleric"
+        ],
+        "type": "Heroic Traits"
+    },
+    {
+        "id": "castellan",
+        "names": [
+            "Castellan"
+        ],
+        "type": "Heroic Traits"
+    },
+    {
+        "id": "bannerman",
+        "names": [
+            "Bannerman"
+        ],
+        "type": "Heroic Traits"
+    },
+    {
+        "id": "godspeaker",
+        "names": [
+            "Godspeaker",
+            "Messager des dieux",
+            "Portavoz de Dios"
+        ],
+        "type": "Big Name",
+        "army": "OK"
+    },
+    {
+        "id": "gutRoarer",
+        "names": [
+            "Gut Roarer",
+            "Gargouilleur tonitruant",
+            "Rugetripas"
+        ],
+        "type": "Big Name",
+        "army": "OK"
+    },
+    {
+        "id": "hoardmaster",
+        "names": [
+            "Hoardmaster",
+            "Maître du butin",
+            "Coleccionista de Tesoros"
+        ],
+        "type": "Big Name",
+        "army": "OK"
+    },
+    {
+        "id": "trolleater",
+        "names": [
+            "Trolleater",
+            "Mange-trolls",
+            "Devoratrols"
+        ],
+        "type": "Big Name",
+        "army": "OK"
+    },
+    {
+        "id": "spinesplitter",
+        "names": [
+            "Spinesplitter",
+            "Brise-échine",
+            "Parteespinazos"
+        ],
+        "type": "Big Name",
+        "army": "OK"
+    },
+    {
+        "id": "firebrand",
+        "names": [
+            "Firebrand",
+            "Crache-feu",
+            "Marca de Fuego"
+        ],
+        "type": "Big Name",
+        "army": "OK"
+    },
+    {
+        "id": "headhunterOk",
+        "names": [
+            "Headhunter",
+            "Chasseur de têtes",
+            "Cazacabezas"
+        ],
+        "type": "Big Name",
+        "army": "OK"
+    },
+    {
+        "id": "scraplord",
+        "names": [
+            "Scraplord",
+            "Grappillemaître",
+            "Señor de la Chatarra"
+        ],
+        "type": "Big Name",
+        "army": "OK"
+    },
+    {
+        "id": "rottenjaw",
+        "names": [
+            "Rottenjaw",
+            "Mâchoire pourrie",
+            "Mandíbulapodrida"
+        ],
+        "type": "Big Name",
+        "army": "OK"
+    },
+    {
+        "id": "bridgeTroll",
+        "names": [
+            "Bridge Troll",
+            "Troll des marais",
+            "Trol de Puente"
+        ],
+        "type": "Troll Race"
+    },
+    {
+        "id": "forestTroll",
+        "names": [
+            "Forest Troll",
+            "Troll des forêts",
+            "Trol de Bosque"
+        ],
+        "type": "Troll Race"
+    },
+    {
+        "id": "TODO",
+        "names": [
+            "river troll"
+        ],
+        "type": "Troll Race"
+    },
+    {
+        "id": "monolithOfVitalism",
+        "names": [
+            "Monolith of Vitalism",
+            "Monolithe de vitalisme",
+            "Monolito de Vitalidad"
+        ],
+        "type": "Howdah",
+        "army": "SA"
+    },
+    {
+        "id": "lodestoneShield",
+        "names": [
+            "Lodestone Shield",
+            "Bouclier de magnétite",
+            "Escudo de Calamita"
+        ],
+        "type": "Howdah",
+        "army": "SA"
+    },
+    {
+        "id": "magneticGreatBow",
+        "names": [
+            "Magnetic Great Bow",
+            "Grand arc magnétique",
+            "Gran Arco Magnético"
+        ],
+        "type": "Howdah",
+        "army": "SA"
+    },
+    {
+        "id": "venomousFortress",
+        "names": [
+            "Venomous Fortress",
+            "Forteresse venimeuse",
+            "Fortaleza Venenosa"
+        ],
+        "type": "Howdah",
+        "army": "SA"
+    },
+    {
+        "id": "carvedWisdom",
+        "names": [
+            "Carved Wisdom",
+            "Glyphe de sagesse",
+            "Sabiduría Tallada"
+        ],
+        "type": "Howdah",
+        "army": "SA"
+    },
+    {
+        "id": "suncatcherCrystal",
+        "names": [
+            "Suncatcher Crystal",
+            "Cristal piège-soleil",
+            "Cristal Atrapasol"
+        ],
+        "type": "Howdah",
+        "army": "SA"
+    },
+    {
+        "id": "TODO",
+        "names": [
+            "veil mastery"
+        ],
+        "type": "Arcane Mastery"
+    },
+    {
+        "id": "forbiddenMastery",
+        "names": [
+            "Forbidden Mastery",
+            "Maîtrise de l’interdit",
+            "Maestría Prohibida"
+        ],
+        "type": "Arcane Mastery"
+    },
+    {
+        "id": "eternalMastery",
+        "names": [
+            "Eternal Mastery",
+            "Maîtrise éternelle",
+            "Maestría Eterna"
+        ],
+        "type": "Arcane Mastery"
+    },
+    {
+        "id": "TODO",
+        "names": [
+            "farseeing mastery"
+        ],
+        "type": "Arcane Mastery"
+    },
+    {
+        "id": "mystifyingMastery",
+        "names": [
+            "Mystifying Mastery",
+            "Maîtrise mystifiante",
+            "Maestría Desconcertante"
+        ],
+        "type": "Telepathic Mastery"
+    },
+    {
+        "id": "TODO",
+        "names": [
+            "maddening mastery"
+        ],
+        "type": "Telepathic Mastery"
+    },
+    {
+        "id": "TODO",
+        "names": [
+            "invasive mastery"
+        ],
+        "type": "Telepathic Mastery"
+    },
+    {
+        "id": "guidingMastery",
+        "names": [
+            "Guiding Mastery",
+            "Maîtrise guidante",
+            "Maestría Guía"
+        ],
+        "type": "Telepathic Mastery"
+    },
+    {
+        "id": "forestGuardian",
+        "names": [
+            "Forest Guardian"
+        ],
+        "type": "Kindred",
+        "army": "SE"
+    },
+    {
+        "id": "bladedancer",
+        "names": [
+            "Blade Dancer"
+        ],
+        "type": "Kindred",
+        "army": "SE"
+    },
+    {
+        "id": "wildhunter",
+        "names": [
+            "Wild Hunter"
+        ],
+        "type": "Kindred",
+        "army": "SE"
+    },
+    {
+        "id": "pathfinder",
+        "names": [
+            "Pathfinder"
+        ],
+        "type": "Kindred",
+        "army": "SE"
+    },
+    {
+        "id": "shapeshifter",
+        "names": [
+            "Shapeshifter"
+        ],
+        "type": "Kindred",
+        "army": "SE"
+    },
+    {
+        "id": "entanglingVines",
+        "names": [
+            "Entangling Vines"
+        ],
+        "type": "Aspect of Nature",
+        "army": "SE"
+    },
+    {
+        "id": "scarredBark",
+        "names": [
+            "Scarred Bark"
+        ],
+        "type": "Aspect of Nature",
+        "army": "SE"
+    },
+    {
+        "id": "toxicSpores",
+        "names": [
+            "Toxic Spores"
+        ],
+        "type": "Aspect of Nature",
+        "army": "SE"
+    },
+    {
+        "id": "oakenCrown",
+        "names": [
+            "Oaken Crown"
+        ],
+        "type": "Aspect of Nature",
+        "army": "SE"
+    },
+    {
+        "id": "verdantRebirth",
+        "names": [
+            "Verdant Rebirth"
+        ],
+        "type": "Aspect of Nature",
+        "army": "SE"
+    },
+    {
+        "id": "lordOfTheBarrowLegion",
+        "names": [
+            "Lord of the Barrow Legion",
+            "Seigneur de la légion des tertres",
+            "Señor de la Legión de los Túmulos"
+        ],
+        "type": "Lord of Undeath"
+    },
+    {
+        "id": "commanderOfTheterracottaArmy",
+        "names": [
+            "Commander of the Terracotta Army"
+        ],
+        "type": "Lord of Undeath"
+    },
+    {
+        "id": "deathlessNoble",
+        "names": [
+            "Deathless Noble",
+            "Aristocrate immortel",
+            "Noble Inmortal"
+        ],
+        "type": "Occupation"
+    },
+    {
+        "id": "tombArchitect",
+        "names": [
+            "Tomb Architect",
+            "Architecte des tombes",
+            "Arquitecto del Sepulcro"
+        ],
+        "type": "Occupation"
+    },
+    {
+        "id": "tombHarbinger",
+        "names": [
+            "Tomb Harbinger",
+            "Proclamateur des tombes",
+            "Emisario del Sepulcro"
+        ],
+        "type": "Occupation"
+    },
+    {
+        "id": "lahmia",
+        "names": [
+            "Lahmia"
+        ],
+        "type": "Ancestral Blood Power",
+        "army": "VC"
+    },
+    {
+        "id": "sangreal",
+        "names": [
+            "Sangreal",
+            "Sangréal"
+        ],
+        "type": "Ancestral Blood Power",
+        "army": "VC"
+    },
+    {
+        "id": "strigoi",
+        "names": [
+            "Strigoi",
+            "Stryge"
+        ],
+        "type": "Ancestral Blood Power",
+        "army": "VC"
+    },
+    {
+        "id": "vetala",
+        "names": [
+            "Vetala",
+            "Vétala"
+        ],
+        "type": "Ancestral Blood Power",
+        "army": "VC"
+    },
+    {
+        "id": "bloodMagic",
+        "names": [
+            "Blood Magic",
+            "Magie du sang",
+            "Magia de Sangre"
+        ],
+        "type": "Blood Powers",
+        "army": "VC"
+    },
+    {
+        "id": "commandment",
+        "names": [
+            "Commandment",
+            "Commandement",
+            "Mandato"
+        ],
+        "type": "Blood Powers",
+        "army": "VC"
+    },
+    {
+        "id": "eternalDuellist",
+        "names": [
+            "Eternal Duellist",
+            "Duelliste éternel",
+            "Duelista Eterno"
+        ],
+        "type": "Blood Powers",
+        "army": "VC"
+    },
+    {
+        "id": "ghoulLord",
+        "names": [
+            "Ghoul Lord",
+            "Seigneur des goules",
+            "Señor Necrófago"
+        ],
+        "type": "Blood Powers",
+        "army": "VC"
+    },
+    {
+        "id": "arcaneKnowledge",
+        "names": [
+            "Arcane Knowledge",
+            "Connaissance des arcanes",
+            "Conocimiento Arcano"
+        ],
+        "type": "Blood Powers",
+        "army": "VC"
+    },
+    {
+        "id": "monsterHunter",
+        "names": [
+            "Monster Hunter",
+            "Chasseur de monstres",
+            "Cazador de Monstruos"
+        ],
+        "type": "Blood Powers",
+        "army": "VC"
+    },
+    {
+        "id": "crimsonRage",
+        "names": [
+            "Crimson Rage",
+            "Rage écarlate",
+            "Rabia Carmesí"
+        ],
+        "type": "Blood Powers",
+        "army": "VC"
+    },
+    {
+        "id": "stormCaller",
+        "names": [
+            "Storm Caller",
+            "Invocateur de l’orage",
+            "Invocador de Tormentas"
+        ],
+        "type": "Blood Powers",
+        "army": "VC"
+    },
+    {
+        "id": "flyingHorror",
+        "names": [
+            "Flying Horror",
+            "Horreur volante",
+            "Horror Volador"
+        ],
+        "type": "Blood Powers",
+        "army": "VC"
+    },
+    {
+        "id": "mesmerisingGaze",
+        "names": [
+            "Mesmerising Gaze",
+            "Regard envoûtant",
+            "Mirada Fascinante"
+        ],
+        "type": "Blood Powers",
+        "army": "VC"
+    },
+    {
+        "id": "unbreakableWill",
+        "names": [
+            "Unbreakable Will",
+            "Volonté implacable",
+            "Voluntad Inquebrantable"
+        ],
+        "type": "Blood Powers",
+        "army": "VC"
+    },
+    {
+        "id": "mysteriesOfTheNight",
+        "names": [
+            "Mysteries of the Night",
+            "Mystères nocturnes",
+            "Misterios de la Noche"
+        ],
+        "type": "Blood Powers",
+        "army": "VC"
+    },
+    {
+        "id": "bestialBulk",
+        "names": [
+            "Bestial Bulk",
+            "Forme bestiale",
+            "Corpulencia Bestial"
+        ],
+        "type": "Blood Powers",
+        "army": "VC"
+    },
+    {
+        "id": "pontifexMaximus",
+        "names": [
+            "Pontifex Maximus"
+        ],
+        "type": "Mortal Origin"
+    },
+    {
+        "id": "iAmTheSenate",
+        "names": [
+            "I am the Senate",
+            "Le Sénat, c’est moi",
+            "Yo soy el Senado"
+        ],
+        "type": "Mortal Origin"
+    },
+    {
+        "id": "lordOfTheLegions",
+        "names": [
+            "Lord of the Legions",
+            "Seigneur des légions",
+            "Señor de las Legiones"
+        ],
+        "type": "Mortal Origin"
+    },
+    {
+        "id": "girdedByAcratos",
+        "names": [
+            "Girded by Acratos",
+            "Protégé par Acratos",
+            "Ceñido por Acratos"
+        ],
+        "type": "Patron Deity"
+    },
+    {
+        "id": "fortifiedByUdius",
+        "names": [
+            "Fortified by Udius",
+            "Fortifié par Udius",
+            "Fortificado por Udius"
+        ],
+        "type": "Patron Deity"
+    },
+    {
+        "id": "enlightenedByFavana",
+        "names": [
+            "Enlightened by Favana",
+            "Éclairé par Favana",
+            "Iluminado por Favana"
+        ],
+        "type": "Patron Deity"
+    },
+    {
+        "id": "fetthisFleshmaster",
+        "names": [
+            "Fetthis Fleshmaster",
+            "Maître-chair de la Maison Fetthis",
+            "Maestro de la Carne Fetthis"
+        ],
+        "type": "House"
+    },
+    {
+        "id": "rakachitTechnocrat",
+        "names": [
+            "Rakachit Technocrat",
+            "Technocrate de la Maison Rakatchitt",
+            "Tecnócrata Rakachit"
+        ],
+        "type": "House"
+    },
+    {
+        "id": "skorchitAlchemist",
+        "names": [
+            "Skorchit Alchemist",
+            "Alchimiste de la Maison Skortchitt",
+            "Alquimista Skorchit"
+        ],
+        "type": "House"
+    },
+    {
+        "id": "stygianOverseer",
+        "names": [
+            "Stygian Overseer",
+            "Contremaître de la Maison Stygia",
+            "Supervisor Estigio"
+        ],
+        "type": "House"
+    },
+    {
+        "id": "envy",
+        "names": [
+            "Envy",
+            "Envie",
+            "Envidia"
+        ],
+        "type": "Favour"
+    },
+    {
+        "id": "gluttony",
+        "names": [
+            "Gluttony",
+            "Glouttonerie",
+            "Gula"
+        ],
+        "type": "Favour"
+    },
+    {
+        "id": "greed",
+        "names": [
+            "Greed",
+            "Cupidité",
+            "Avaricia"
+        ],
+        "type": "Favour"
+    },
+    {
+        "id": "lust",
+        "names": [
+            "Lust",
+            "Luxure",
+            "Lujuria"
+        ],
+        "type": "Favour"
+    },
+    {
+        "id": "pride",
+        "names": [
+            "Pride",
+            "Orgueil",
+            "Orgullo"
+        ],
+        "type": "Favour"
+    },
+    {
+        "id": "sloth",
+        "names": [
+            "Sloth",
+            "Apathie",
+            "Pereza"
+        ],
+        "type": "Favour"
+    },
+    {
+        "id": "wrath",
+        "names": [
+            "Wrath",
+            "Colère",
+            "Ira"
+        ],
+        "type": "Favour"
+    },
+    {
+        "id": "daemonicWings",
+        "names": [
+            "Daemonic Wings",
+            "Ailes démoniaques",
+            "Alas Demoníacas"
+        ],
+        "type": "Gifts of the Dark Gods"
+    },
+    {
+        "id": "darkPrelate",
+        "names": [
+            "Dark Prelate",
+            "Sombre prélat",
+            "Prelado Oscuro"
+        ],
+        "type": "Gifts of the Dark Gods"
+    },
+    {
+        "id": "entropicAura",
+        "names": [
+            "Entropic Aura",
+            "Aura entropique",
+            "Aura de Entropía"
+        ],
+        "type": "Gifts of the Dark Gods"
+    },
+    {
+        "id": "idolOfSpite",
+        "names": [
+            "Idol of Spite",
+            "Idole malveillante",
+            "Ídolo del Rencor"
+        ],
+        "type": "Gifts of the Dark Gods"
+    },
+    {
+        "id": "luckOfTheDarkGods",
+        "names": [
+            "Luck of the Dark Gods",
+            "Fortune des Dieux Sombres",
+            "Suerte de los Dioses Oscuros"
+        ],
+        "type": "Gifts of the Dark Gods"
+    },
+    {
+        "id": "vanguard",
+        "names": [
+            "Vanguard",
+            "Avant-garde#1~(#1~)",
+            "Avanguardia#1~(#1)",
+            "Van\\-guardia#1~(#1~)"
+        ],
+        "type": "Special Rule"
+    },
+    {
+        "id": "shield",
+        "names": [
+            "Shield",
+            "Bouclier",
+            "Scudo",
+            "Escudo"
+        ],
+        "type": "Armour"
+    },
+    {
+        "id": "bigBrother",
+        "names": [
+            "Big Brother",
+            "Grand frère",
+            "Gran Hermano"
+        ],
+        "type": "Special Rule"
+    },
+    {
+        "id": "ambushBattlefieldEdge",
+        "names": [
+            "Ambush (Battlefield Edge)"
+        ],
+        "type": "Special Rule"
+    },
+    {
+        "id": "musicianAndStandardBearer",
+        "names": [
+            "Musician and Standard Bearer"
+        ],
+        "type": "Command Group"
+    },
+    {
+        "id": "cavalryBow",
+        "names": [
+            "Cavalry Shortbow"
+        ],
+        "type": "Shooting Weapons"
+    },
+    {
+        "id": "scout",
+        "names": [
+            "Scout",
+            "Éclaireur",
+            "Esploratore",
+            "Explorador"
+        ],
+        "type": "Special Rule"
+    },
+    {
+        "id": "ambush",
+        "names": [
+            "Ambush",
+            "Embuscade#1~(#1)",
+            "Imboscata#1~(#1)",
+            "Emboscada#1~(#1)"
+        ],
+        "type": "Special Rule"
+    },
+    {
+        "id": "uprootedTree",
+        "names": [
+            "Uprooted Tree",
+            "Arbre déraciné",
+            "Albero Sradicato",
+            "Árbol Arrancado"
+        ],
+        "type": "Melee Weapons",
+        "army": "BH"
+    },
+    {
+        "id": "lightTroopsAndVanguard",
+        "names": [
+            "Light Troops and Vanguard"
+        ],
+        "type": "Mount",
+        "army": "BH"
+    },
+    {
+        "id": "drunk",
+        "names": [
+            "Drunk",
+            "Ivre",
+            "Ubriaco",
+            "Bebida"
+        ],
+        "type": "Special Rule",
+        "army": "BH"
+    },
+    {
+        "id": "lootedBooze",
+        "names": [
+            "Looted Booze",
+            "Gnôle chapardée",
+            "Alcol Depredato",
+            "Licor Saqueado"
+        ],
+        "type": "Special Rule",
+        "army": "BH"
+    },
+    {
+        "id": "huntingCall",
+        "names": [
+            "Hunting Call",
+            "Appel à la chasse",
+            "Richiamo di Caccia",
+            "Llamada a la Cacería"
+        ],
+        "type": "Leadership",
+        "army": "BH"
+    },
+    {
+        "id": "altarOfNabh",
+        "names": [
+            "Altar of Nabh",
+            "Autel de Nabh",
+            "Altare di Nabh",
+            "Altar de Nabh"
+        ],
+        "type": "Divine Altar",
+        "army": "DE"
+    },
+    {
+        "id": "altarOfTila",
+        "names": [
+            "Altar of Tila",
+            "Autel de Tila",
+            "Altare di Tila",
+            "Atar de Tila"
+        ],
+        "type": "Divine Altar",
+        "army": "DE"
+    },
+    {
+        "id": "altarOfYema",
+        "names": [
+            "Altar of Yema",
+            "Autel de Yema",
+            "Altare di Yema",
+            "Altar de Yema"
+        ],
+        "type": "Divine Altar",
+        "army": "DE"
+    },
+    {
+        "id": "templeAcolytes",
+        "names": [
+            "Temple Acolytes",
+            "Acolytes du Temple",
+            "Accoliti del Tempio",
+            "Acólitos del Templo"
+        ],
+        "type": "Unit Option",
+        "army": "DE"
+    },
+    {
+        "id": "warlockAcolytes",
+        "names": [
+            "Warlock Acolytes",
+            "Acolytes conjurateurs",
+            "Stregoni Accoliti",
+            "Brujos Acólitos"
+        ],
+        "type": "Unit Option",
+        "army": "DE"
+    },
+    {
+        "id": "academyCommander",
+        "names": [
+            "Academy Commander",
+            "Commandant de l’Académie",
+            "Comandante dell’Accademia",
+            "Comandante de la Academia"
+        ],
+        "type": "Unit Option",
+        "army": "DE"
+    },
+    {
+        "id": "beastmaster",
+        "names": [
+            "Beastmaster",
+            "Belluaire",
+            "Padrone del Serraglio",
+            "Maestro de Bestias"
+        ],
+        "type": "Unit Option",
+        "army": "DE"
+    },
+    {
+        "id": "decoratedCorsair",
+        "names": [
+            "Decorated Corsair",
+            "Terreur des mers",
+            "Corsaro Decorato",
+            "Corsario Condecorado"
+        ],
+        "type": "Unit Option",
+        "army": "DE"
+    },
+    {
+        "id": "colossalKraken",
+        "names": [
+            "Colossal Kraken",
+            "Kraken colossal",
+            "Kraken Colossale",
+            "Kraken Colosal"
+        ],
+        "type": "Unit Option",
+        "army": "DE"
+    },
+    {
+        "id": "extraordinarySpecimen",
+        "names": [
+            "Extraordinary Specimen",
+            "Spécimen extraordinaire",
+            "Esemplare Straordinario",
+            "Espécimen Extraordinario"
+        ],
+        "type": "Unit Option",
+        "army": "DE"
+    },
+    {
+        "id": "commandingPresence",
+        "names": [
+            "Commanding Presence"
+        ],
+        "type": "Unit Option",
+        "army": "DE"
+    },
+    {
+        "id": "monsterSeeker",
+        "names": [
+            "Monster Seeker",
+            "Traqueur de monstres",
+            "Squartamostri",
+            "Buscamonstruos"
+        ],
+        "type": "Unit Option",
+        "army": "DH"
+    },
+    {
+        "id": "grimResolve",
+        "names": [
+            "Grim Resolve",
+            "Opiniâtre",
+            "Tetra Determinazione",
+            "Determinación Severa"
+        ],
+        "type": "Unit Option",
+        "army": "DH"
+    },
+    {
+        "id": "shieldAndShieldWall",
+        "names": [
+            "Shield and Shield Wall",
+            "MISSING"
+        ],
+        "type": "Melee Weapons",
+        "army": "DH"
+    },
+    {
+        "id": "ancientGrudge",
+        "names": [
+            "Ancient Grudge",
+            "Vieille rancune",
+            "Antico Rancore",
+            "Agravio Ancestral",
+            "Agravio Ancestral#1~(#1)"
+        ],
+        "type": "Leadership",
+        "army": "DH"
+    },
+    {
+        "id": "greatWeaponAndShield",
+        "names": [
+            "Great Weapon and Shield"
+        ],
+        "type": "Melee Weapons",
+        "army": "DH"
+    },
+    {
+        "id": "holdstone",
+        "names": [
+            "Holdstone",
+            "Pierre de la Forteresse",
+            "MISSING"
+        ],
+        "type": "Special Rule",
+        "army": "DH"
+    },
+    {
+        "TODO": "Fieldartillery option; type guessed",
+        "id": "flamingShots",
+        "names": [
+            "Flaming Shots",
+            "Tirs enflammés",
+            "Colpo Incendiario",
+            "MISSING"
+        ],
+        "type": "Artillery Weapons",
+        "army": "DH"
+    },
+    {
+        "id": "cragWarden",
+        "names": [
+            "Crag Warden",
+            "Veilleurs des contreforts",
+            "Guardiano del Dirupo",
+            "Guardia del Peñasco"
+        ],
+        "type": "Special Rule",
+        "army": "DH"
+    },
+    {
+        "id": "brothersOfVengeance",
+        "names": [
+            "Brothers of Vengeance",
+            "Frères de vengeance",
+            "Fratelli nella Vendetta",
+            "Hermanos de Venganza"
+        ],
+        "type": "Unit Option",
+        "army": "DH"
+    },
+    {
+        "id": "shrapnelGrenades",
+        "names": [
+            "Shrapnel Grenades",
+            "Grenades",
+            "Granate a Frammentazione",
+            "Granadas de Metralla"
+        ],
+        "type": "Shooting Weapons",
+        "army": "DH"
+    },
+    {
+        "id": "shrapnelBombs",
+        "names": [
+            "Shrapnel Bombs",
+            "Réserve de bombes",
+            "Bombe a Frammentazione",
+            "Bombas de Metralla"
+        ],
+        "type": "Shooting Weapons",
+        "army": "DH"
+    },
+    {
+        "id": "favouredOfPride",
+        "names": [
+            "Favoured of Pride",
+            "Favorito dalla Superbia",
+            "Favorecido de Orgullo"
+        ],
+        "type": "Favour",
+        "army": "DL"
+    },
+    {
+        "id": "favouredOfGluttony",
+        "names": [
+            "Favoured of Gluttony",
+            "Prediletto dalla Gola",
+            "Favorecido de Gula"
+        ],
+        "type": "Favour",
+        "army": "DL"
+    },
+    {
+        "id": "favouredOfWrath",
+        "names": [
+            "Favoured of Wrath",
+            "Prediletto dall’Ira",
+            "Favorecido de Ira"
+        ],
+        "type": "Favour",
+        "army": "DL"
+    },
+    {
+        "id": "favouredOfGreed",
+        "names": [
+            "Favoured of Greed",
+            "Prediletto dall’Avarizia",
+            "Favorecido de Avaricia"
+        ],
+        "type": "Favour",
+        "army": "DL"
+    },
+    {
+        "id": "favouredOfSloth",
+        "names": [
+            "Favoured of Sloth",
+            "Prediletto dall’Accidia",
+            "Favorecido de Pereza"
+        ],
+        "type": "Favour",
+        "army": "DL"
+    },
+    {
+        "id": "favouredOfEnvy",
+        "names": [
+            "Favoured of Envy",
+            "Prediletto dall’Invidia",
+            "Favorecido de Envidia"
+        ],
+        "type": "Favour",
+        "army": "DL"
+    },
+    {
+        "id": "favouredOfLust",
+        "names": [
+            "Favoured of Lust",
+            "Prediletto dalla Lussuria",
+            "Favorecido de Lujuria"
+        ],
+        "type": "Favour",
+        "army": "DL"
+    },
+    {
+        "id": "horrifyingAppendage",
+        "names": [
+            "Horrifying Appendage",
+            "MISSING",
+            "Apéndice Horripilante"
+        ],
+        "type": "Manifestations",
+        "deity": "Father Chaos",
+        "army": "DL"
+    },
+    {
+        "id": "feathersOfShadows",
+        "names": [
+            "Feathers of Shadows",
+            "MISSING"
+        ],
+        "type": "Manifestations",
+        "deity": "Father Chaos",
+        "army": "DL"
+    },
+    {
+        "id": "engineOfDamnation",
+        "names": [
+            "Engine of Damnation",
+            "Congegno della Dannazione",
+            "Motor de Condenación"
+        ],
+        "type": "Unit Option",
+        "army": "DL"
+    },
+    {
+        "id": "threshingEngine",
+        "names": [
+            "Threshing Engine",
+            "Congegno Trebbiatore",
+            "Máquina Trilladora"
+        ],
+        "type": "Unit Option",
+        "army": "DL"
+    },
+    {
+        "id": "hordeThresher",
+        "names": [
+            "Horde Thresher",
+            "Trebbiatore di Moltitudini",
+            "Trillador de la Horda"
+        ],
+        "type": "Unit Option",
+        "army": "DL"
+    },
+    {
+        "id": "legionThresher",
+        "names": [
+            "Legion Thresher",
+            "Trebbiatore di Legioni",
+            "Trillador de la Legión"
+        ],
+        "type": "Unit Option",
+        "army": "DL"
+    },
+    {
+        "id": "horseAndLightTroops",
+        "names": [
+            "Horse and Light Troops"
+        ],
+        "type": "Mount",
+        "army": "EoS"
+    },
+    {
+        "id": "hidden",
+        "names": [
+            "Hidden",
+            "Dissimulé",
+            "Nascosto",
+            "Oculto"
+        ],
+        "type": "Special Rule",
+        "army": "EoS"
+    },
+    {
+        "id": "irregulars",
+        "names": [
+            "Irregulars",
+            "Irréguliers",
+            "Irregulares"
+        ],
+        "type": "Special Rule",
+        "army": "EoS"
+    },
+    {
+        "id": "imperialPrince",
+        "names": [
+            "Imperial Prince",
+            "Prince impérial",
+            "Príncipe Imperial"
+        ],
+        "type": "Leadership",
+        "army": "EoS"
+    },
+    {
+        "id": "greatTactician",
+        "names": [
+            "Great Tactician",
+            "Tacticien talentueux",
+            "Maestro Táctico"
+        ],
+        "type": "Leadership",
+        "army": "EoS"
+    },
+    {
+        "id": "zealot",
+        "names": [
+            "Zealot",
+            "Ardeur fanatique",
+            "Zelote"
+        ],
+        "type": "Special Rule",
+        "army": "EoS"
+    },
+    {
+        "id": "dragonforgedArmour",
+        "names": [
+            "Dragonforged Armour",
+            "Armure du feu-dragon",
+            "Armadura Forjada de Dragón"
+        ],
+        "type": "Armour",
+        "army": "HE"
+    },
+    {
+        "id": "arandaiSpear",
+        "names": [
+            "Arandai Spear",
+            "Lance arandaise",
+            "Lanza Arandai"
+        ],
+        "type": "Melee Weapons",
+        "army": "HE"
+    },
+    {
+        "id": "firePhoenix",
+        "names": [
+            "Fire Phoenix",
+            "Phénix de feu",
+            "Fénix de Fuego"
+        ],
+        "type": "Unit Option",
+        "army": "HE"
+    },
+    {
+        "id": "frostPhoenix",
+        "names": [
+            "Frost Phoenix",
+            "Phénix de givre",
+            "Fénix de Hielo"
+        ],
+        "type": "Unit Option",
+        "army": "HE"
+    },
+    {
+        "id": "wardensBond",
+        "names": [
+            "Warden’s Bond",
+            "Gardien lié",
+            "Vínculo de Guardián"
+        ],
+        "type": "Unit Option",
+        "army": "HE"
+    },
+    {
+        "id": "infernalLash",
+        "names": [
+            "Infernal Lash",
+            "Fouet infernal",
+            "Látigo Infernal"
+        ],
+        "type": "Melee Weapons",
+        "army": "ID"
+    },
+    {
+        "id": "towerShield",
+        "names": [
+            "Tower Shield",
+            "Pavois",
+            "Escudo de Torre"
+        ],
+        "type": "Armour",
+        "army": "ID"
+    },
+    {
+        "id": "exclusiveCitadelGuardAndFlintlockAxes",
+        "names": [
+            "Flintlock Axe and Exclusive (Citadel Guard)",
+            "(#1)"
+        ],
+        "type": "Unit Option",
+        "army": "ID"
+    },
+    {
+        "id": "exclusiveinfernalWarriorAndGreatWeapon",
+        "names": [
+            "Great Weapon and Exclusive (Infernal Warrior)"
+        ],
+        "type": "Unit Option",
+        "army": "ID"
+    },
+    {
+        "id": "rockCrusher",
+        "names": [
+            "Rock Crusher",
+            "Brise-roc",
+            "Trituradora de Roca"
+        ],
+        "type": "Unit Option",
+        "army": "ID"
+    },
+    {
+        "id": "zigguratRegulars",
+        "names": [
+            "Ziggurat Regulars",
+            "Défenseurs de la Ziggourat",
+            "MISSING"
+        ],
+        "type": "Unit Option",
+        "army": "ID"
+    },
+    {
+        "id": "walkingVolcano",
+        "names": [
+            "Walking Volcano",
+            "Volcan ambulant",
+            "Volcán Andante"
+        ],
+        "type": "Unit Option",
+        "army": "ID"
+    },
+    {
+        "id": "walkingEarthquake",
+        "names": [
+            "Walking Earthquake",
+            "Séisme ambulant",
+            "Terremoto Andante"
+        ],
+        "type": "Unit Option",
+        "army": "ID"
+    },
+    {
+        "id": "keysToTheCitadel",
+        "names": [
+            "Keys to the Citadel",
+            "Clés de la Citadelle",
+            "Llaves de la Ciudadela"
+        ],
+        "type": "Unit Option",
+        "army": "ID"
+    },
+    {
+        "id": "lightTroopsAndfanTheFlames",
+        "names": [
+            "Light Troops and Fan the Flames"
+        ],
+        "type": "Mount",
+        "army": "ID"
+    },
+    {
+        "id": "taurukhRitual",
+        "names": [
+            "Taurukh Ritual",
+            "Rituel taurukh",
+            "Ritual Taurukh"
+        ],
+        "type": "Mount",
+        "army": "ID"
+    },
+    {
+        "id": "sainted",
+        "names": [
+            "Sainted"
+        ],
+        "type": "Special Rule",
+        "army": "KoE"
+    },
+    {
+        "id": "hoodedMen",
+        "names": [
+            "Hooded Men"
+        ],
+        "type": "Unit Option",
+        "army": "KoE"
+    },
+    {
+        "id": "crossbowsAndVanguard",
+        "names": [
+            "Crossbow and Vanguard"
+        ],
+        "type": "Unit Option",
+        "army": "KoE"
+    },
+    {
+        "id": "preparedPosition",
+        "names": [
+            "Prepared Position"
+        ],
+        "type": "Special Rule",
+        "army": "KoE"
+    },
+    {
+        "id": "theFatedHour",
+        "names": [
+            "The Fated Hour"
+        ],
+        "type": "Unit Option",
+        "army": "KoE"
+    },
+    {
+        "id": "championOfTheGreenKnight",
+        "names": [
+            "Champion of the Green Knight"
+        ],
+        "type": "Unit Option",
+        "army": "KoE"
+    },
+    {
+        "id": "chosenOfTheSnowChilde",
+        "names": [
+            "Chosen of the Snow Childe"
+        ],
+        "type": "Unit Option",
+        "army": "KoE"
+    },
+    {
+        "id": "wardenOfTheHoodedMan",
+        "names": [
+            "Warden of the Hooded Man"
+        ],
+        "type": "Unit Option",
+        "army": "KoE"
+    },
+    {
+        "id": "longbowWithShotsThree",
+        "names": [
+            "Longbow with Shots 3"
+        ],
+        "type": "Shooting Weapons",
+        "army": "KoE"
+    },
+    {
+        "id": "solemnOath",
+        "names": [
+            "Solemn Oath"
+        ],
+        "type": "Unit Option",
+        "army": "KoE"
+    },
+    {
+        "id": "ordoWardens",
+        "names": [
+            "Ordo Wardens"
+        ],
+        "type": "Unit Option",
+        "army": "KoE"
+    },
+    {
+        "id": "castleGuard",
+        "names": [
+            "Castle Guard"
+        ],
+        "type": "Unit Option",
+        "army": "KoE"
+    },
+    {
+        "id": "knightsForlorn",
+        "names": [
+            "Knights Forlorn"
+        ],
+        "type": "Unit Option",
+        "army": "KoE"
+    },
+    {
+        "id": "courtierOfTheDawn",
+        "names": [
+            "Courtier of the Dawn"
+        ],
+        "type": "Unit Option",
+        "army": "KoE"
+    },
+    {
+        "id": "courtierOfTheDusk",
+        "names": [
+            "Courtier of the Dusk"
+        ],
+        "type": "Unit Option",
+        "army": "KoE"
+    },
+    {
+        "id": "huntingSpearAndIronFist",
+        "names": [
+            "Iron Fist and Hunting Spear",
+            "(#1)"
+        ],
+        "type": "Shooting Weapons",
+        "army": "OK"
+    },
+    {
+        "id": "braceOfOgrePistolsVeterans",
+        "names": [
+            "Brace of Ogre Pistols and Lethal Strike (Shooting)",
+            "(#1)"
+        ],
+        "type": "Shooting Weapons",
+        "army": "OK"
+    },
+    {
+        "id": "leaderOfThePack",
+        "names": [
+            "Leader of the Pack",
+            "Chef de meute",
+            "Líder de la Manada"
+        ],
+        "type": "Unit Option",
+        "army": "OK"
+    },
+    {
+        "id": "scoutAndVanguard",
+        "names": [
+            "Scout and Vanguard",
+            ","
+        ],
+        "type": "Special Rule",
+        "army": "OK"
+    },
+    {
+        "id": "firstStrike",
+        "names": [
+            "First Strike"
+        ],
+        "type": "Special Rule",
+        "army": "OK"
+    },
+    {
+        "id": "lethalStrike",
+        "names": [
+            "Lethal Strike"
+        ],
+        "type": "Special Rule",
+        "army": "OK"
+    },
+    {
+        "id": "devastatingCharge",
+        "names": [
+            "Devastating Charge"
+        ],
+        "type": "Special Rule",
+        "army": "OK"
+    },
+    {
+        "id": "magicResistance",
+        "names": [
+            "Magic Resistance"
+        ],
+        "type": "Special Rule",
+        "army": "OK"
+    },
+    {
+        "id": "swiftstride",
+        "names": [
+            "Swiftstride",
+            "Course rapide",
+            "Falcata Rapida",
+            "Zancada Veloz"
+        ],
+        "type": "Special Rule",
+        "army": "OK"
+    },
+    {
+        "id": "bodyguard",
+        "names": [
+            "Bodyguard",
+            "Garde du corps#1~(#1)",
+            "Guardia del Corpo#1~(#1)",
+            "Guardaespaldas#1~(#1)"
+        ],
+        "type": "Special Rule",
+        "army": "OK"
+    },
+    {
+        "id": "creepycrawlies",
+        "names": [
+            "Creepy-Crawlies"
+        ],
+        "type": "Unit Option",
+        "army": "OnG"
+    },
+    {
+        "id": "creepyCrawlies",
+        "names": [
+            "Creepy-Crawlies",
+            "Crapahuteur flippant",
+            "Bichejos Espeluznantes"
+        ],
+        "type": "Unit Option",
+        "army": "OnG"
+    },
+    {
+        "id": "creepers",
+        "names": [
+            "Creepers",
+            "Sournois",
+            "Bichejos Espeluznantes"
+        ],
+        "type": "Unit Option",
+        "army": "OnG"
+    },
+    {
+        "id": "headbashers",
+        "names": [
+            "Headbashers",
+            "Brise-crânes",
+            "Aplastacráneos"
+        ],
+        "type": "Unit Option",
+        "army": "OnG"
+    },
+    {
+        "id": "herd",
+        "names": [
+            "Herd",
+            "Troupeau",
+            "Rebaño"
+        ],
+        "type": "Unit Option",
+        "army": "OnG"
+    },
+    {
+        "id": "dashers",
+        "names": [
+            "Dashers",
+            "Bondisseurs",
+            "Saltarines"
+        ],
+        "type": "Unit Option",
+        "army": "OnG"
+    },
+    {
+        "id": "poisonedSpear",
+        "names": [
+            "Poisoned Spear",
+            "Lance empoisonnée",
+            "Lanza Envenenada"
+        ],
+        "type": "Melee Weapons",
+        "army": "OnG"
+    },
+    {
+        "id": "darrmuAndGoblinGardens",
+        "names": [
+            "Darrmu and Goblin Gardens"
+        ],
+        "type": "Leadership",
+        "army": "OnG"
+    },
+    {
+        "id": "darrmu",
+        "names": [
+            "Darrmu"
+        ],
+        "type": "Leadership",
+        "army": "OnG"
+    },
+    {
+        "id": "cavalryBowAndSpies",
+        "names": [
+            "Cavalry Shortbow and Spies",
+            "(4+)"
+        ],
+        "type": "Shooting Weapons",
+        "army": "OnG"
+    },
+    {
+        "id": "netter",
+        "names": [
+            "Netter",
+            "Rétiaire",
+            "Enredador"
+        ],
+        "type": "Unit Option",
+        "army": "OnG"
+    },
+    {
+        "id": "ongHeadhunter",
+        "names": [
+            "Headhunter",
+            "Chasseur de têtes",
+            "Cazacabezas"
+        ],
+        "type": "Unit Option",
+        "army": "OnG"
+    },
+    {
+        "id": "mauler",
+        "names": [
+            "Mauler",
+            "Sadique",
+            "Matón"
+        ],
+        "type": "Unit Option",
+        "army": "OnG"
+    },
+    {
+        "id": "immenseBulk",
+        "names": [
+            "Immense Bulk",
+            "Mastoc",
+            "Mole Inmensa"
+        ],
+        "type": "Unit Option",
+        "army": "OnG"
+    },
+    {
+        "id": "slitheringFrame",
+        "names": [
+            "Slithering Frame",
+            "Ondulant",
+            "Armazón Serpentino"
+        ],
+        "type": "Unit Option",
+        "army": "OnG"
+    },
+    {
+        "id": "scarredCarapace",
+        "names": [
+            "Scarred Carapace",
+            "Carapace",
+            "Caparazón Mellado"
+        ],
+        "type": "Unit Option",
+        "army": "OnG"
+    },
+    {
+        "id": "wickedHorns",
+        "names": [
+            "Wicked Horns",
+            "Cornu",
+            "Cuernos Retorcidos"
+        ],
+        "type": "Unit Option",
+        "army": "OnG"
+    },
+    {
+        "id": "belovedMascot",
+        "names": [
+            "Beloved Mascot",
+            "Mascotte adorée",
+            "Mascota Adorada"
+        ],
+        "type": "Unit Option",
+        "army": "OnG"
+    },
+    {
+        "id": "armedToTheTeeth",
+        "names": [
+            "Armed to the Teeth",
+            "Armé jusqu’aux dents",
+            "Armado hasta los Dientes"
+        ],
+        "type": "Unit Option",
+        "army": "OnG"
+    },
+    {
+        "id": "tribeLeader",
+        "names": [
+            "Tribe Leader",
+            "Chef de tribu",
+            "Líder de Tribu"
+        ],
+        "type": "Leadership",
+        "army": "OnG"
+    },
+    {
+        "id": "tribeLeaderAndOrcHorde",
+        "names": [
+            "Tribe Leader and Orc Horde"
+        ],
+        "type": "Leadership",
+        "army": "OnG"
+    },
+    {
+        "id": "huntsmanSpider",
+        "names": [
+            "Huntsman Spider",
+            "Araignée chasseresse",
+            "Araña de Cazador"
+        ],
+        "type": "Unit Option",
+        "army": "OnG"
+    },
+    {
+        "id": "caveTroll",
+        "names": [
+            "Cave Troll",
+            "Troll des cavernes",
+            "Trol de Cueva"
+        ],
+        "type": "Troll Race",
+        "army": "OnG"
+    },
+    {
+        "id": "bigWing",
+        "names": [
+            "Big Wing",
+            "Ailes immenses",
+            "Ala Grande"
+        ],
+        "type": "Unit Option",
+        "army": "OnG"
+    },
+    {
+        "id": "rex",
+        "names": [
+            "Rex"
+        ],
+        "type": "Unit Option",
+        "army": "SA"
+    },
+    {
+        "id": "huntLeader",
+        "names": [
+            "Hunt Leader",
+            "Prédateur en chef",
+            "Líder de Caza"
+        ],
+        "type": "Unit Option",
+        "army": "SA"
+    },
+    {
+        "id": "skinkMentor",
+        "names": [
+            "Skink Mentor",
+            "MISSING"
+        ],
+        "type": "Unit Option",
+        "army": "SA"
+    },
+    {
+        "id": "teguMentor",
+        "names": [
+            "Tegu Mentor",
+            "MISSING"
+        ],
+        "type": "Unit Option",
+        "army": "SA"
+    },
+    {
+        "id": "combatLegend",
+        "names": [
+            "Combat Legend",
+            "Guerrier légendaire",
+            "Leyenda del Combate"
+        ],
+        "type": "Unit Option",
+        "army": "SA"
+    },
+    {
+        "id": "ambushfriendlyTitanopod",
+        "names": [
+            "Ambush (Friendly Titanopod)",
+            "allié",
+            "amigo"
+        ],
+        "type": "Special Rule",
+        "army": "SA"
+    },
+    {
+        "id": "corrosiveSpitter",
+        "names": [
+            "Corrosive Spitter",
+            "Cracheur toxique",
+            "Escupidor Corrosivo"
+        ],
+        "type": "Unit Option",
+        "army": "SA"
+    },
+    {
+        "id": "blowpipe",
+        "names": [
+            "Blowpipe",
+            "Sarbacane",
+            "Cerbatana"
+        ],
+        "type": "Shooting Weapons",
+        "army": "SA"
+    },
+    {
+        "id": "chameleon",
+        "names": [
+            "Chameleon",
+            "Caméléon",
+            "Camaleón"
+        ],
+        "type": "Special Rule",
+        "army": "SA"
+    },
+    {
+        "id": "chameleonAndHardTarget",
+        "names": [
+            "Chameleon and Hard Target",
+            ", 1"
+        ],
+        "type": "Special Rule",
+        "army": "SA"
+    },
+    {
+        "id": "masterStrategist",
+        "names": [
+            "Master Strategist",
+            "Maître stratège",
+            "Maestro Estratega"
+        ],
+        "type": "Unit Option",
+        "army": "SA"
+    },
+    {
+        "id": "skinkVeteranOnFootMULTILINE",
+        "names": [
+            "Light Troops, Assigned and Strider (Water Terrain)",
+            "MISSING"
+        ],
+        "type": "Mount",
+        "army": "SA"
+    },
+    {
+        "id": "lightTroopsAndWaterTerrain",
+        "names": [
+            "Light Troops and Strider (Water Terrain)",
+            ","
+        ],
+        "type": "Mount",
+        "army": "SA"
+    },
+    {
+        "id": "greatProtector",
+        "names": [
+            "Great Protector",
+            "Grand Protecteur",
+            "Gran Protector"
+        ],
+        "type": "Unit Option",
+        "army": "SA"
+    },
+    {
+        "id": "elvenCloak",
+        "names": [
+            "Elven Cloak"
+        ],
+        "type": "Armour",
+        "army": "SE"
+    },
+    {
+        "id": "clearingSpirits",
+        "names": [
+            "Clearing Spirits"
+        ],
+        "type": "Unit Option",
+        "army": "SE"
+    },
+    {
+        "id": "heathHunters",
+        "names": [
+            "Heath Hunters"
+        ],
+        "type": "Unit Option",
+        "army": "SE"
+    },
+    {
+        "id": "heathLancers",
+        "names": [
+            "Heath Lancers"
+        ],
+        "type": "Unit Option",
+        "army": "SE"
+    },
+    {
+        "id": "skirmisherKestrels",
+        "names": [
+            "Skirmisher, Light Lance and Sylvan Bow"
+        ],
+        "type": "Unit Option",
+        "army": "SE"
+    },
+    {
+        "id": "terracottaArmy",
+        "names": [
+            "Terracotta Army",
+            "Armée de terre cuite",
+            "Ejército de Terracota"
+        ],
+        "type": "Army Organisation",
+        "army": "UD"
+    },
+    {
+        "id": "barrowLegion",
+        "names": [
+            "Barrow Legion",
+            "Légion des tertres",
+            "Legión de los Túmulos"
+        ],
+        "type": "Army Organisation",
+        "army": "UD"
+    },
+    {
+        "id": "scalesOfDestiny",
+        "names": [
+            "Scales of Destiny",
+            "Balance du destin",
+            "Escamas del Destino"
+        ],
+        "type": "Unit Option",
+        "army": "UD"
+    },
+    {
+        "id": "soulConduitAndHierophant",
+        "names": [
+            "Soul Conduit and Hierophant"
+        ],
+        "type": "Unit Option",
+        "army": "UD"
+    },
+    {
+        "id": "barrowLegionWithShaGuardian",
+        "names": [
+            "Barrow Legion on Sha Guardian",
+            "MISSING"
+        ],
+        "type": "Army Organisation",
+        "army": "UD"
+    },
+    {
+        "id": "commanderOfTheterracottaArmyAndGeneral",
+        "names": [
+            "Commander of the Terracotta Army and General"
+        ],
+        "type": "Leadership",
+        "army": "UD"
+    },
+    {
+        "id": "lordOfTheBarrowLegionAndGeneral",
+        "names": [
+            "Lord of the Barrow Legion and General",
+            "MISSING"
+        ],
+        "type": "Leadership",
+        "army": "UD"
+    },
+    {
+        "id": "curseOfThePharaohAndGeneral",
+        "names": [
+            "Curse of the Pharaoh and General",
+            "MISSING"
+        ],
+        "type": "Leadership",
+        "army": "UD"
+    },
+    {
+        "id": "terracottaArmyAndLoseAmbush",
+        "names": [
+            "Terracotta Army and loses Ambush",
+            "MISSING"
+        ],
+        "type": "Army Organisation",
+        "army": "UD"
+    },
+    {
+        "id": "barrowLegionAndGhastlySwarm",
+        "names": [
+            "Barrow Legion and Ghastly Swarm",
+            "et",
+            "y"
+        ],
+        "type": "Army Organisation",
+        "army": "UD"
+    },
+    {
+        "id": "ambushopenTerrain",
+        "names": [
+            "Ambush (Open Terrain)"
+        ],
+        "type": "Special Rule",
+        "army": "UD"
+    },
+    {
+        "id": "ambushOpenTerrain",
+        "names": [
+            "Ambush (Open Terrain)",
+            "Terrain découvert",
+            "Terreno Abierto"
+        ],
+        "type": "Special Rule",
+        "army": "UD"
+    },
+    {
+        "TODO": "No group in skeletonChariotMount.json; unsure if it is an option or a mount (name taken from loc)",
+        "id": "chariotOfNephetRa",
+        "names": [
+            "Chariot of Nephet-Râ"
+        ],
+        "type": "Mount",
+        "army": "UD"
+    },
+    {
+        "id": "extendedChassis",
+        "names": [
+            "Extended Chassis",
+            "Châssis rallongé",
+            "Chasis Extendido"
+        ],
+        "type": "Unit Option",
+        "army": "VC"
+    },
+    {
+        "id": "greatMonstrousRevenant",
+        "names": [
+            "Great Monstrous Revenant",
+            "Revenant immense",
+            "Gran Espectro Monstruoso"
+        ],
+        "type": "Mount",
+        "army": "VC"
+    },
+    {
+        "TODO": "Option in 'magic' group of Necromancer; unsure whether it is an option or a wizard path",
+        "id": "lich",
+        "names": [
+            "Lich",
+            "Liche"
+        ],
+        "type": "Unit Option",
+        "army": "VC"
+    },
+    {
+        "id": "gatesOfTheNetherworld",
+        "names": [
+            "Gates of the Netherworld",
+            "Portes de l’au-delà",
+            "Puertas del Inframundo"
+        ],
+        "type": "Unit Option",
+        "army": "VC"
+    },
+    {
+        "id": "generalVampire",
+        "names": [
+            "General, Disciplined and The Dead Arise"
+        ],
+        "type": "Leadership",
+        "army": "VC"
+    },
+    {
+        "id": "underworldBeast",
+        "names": [
+            "Underworld Beast",
+            "Abomination des profondeurs",
+            "Bestia del Inframundo"
+        ],
+        "type": "Unit Option",
+        "army": "VS"
+    },
+    {
+        "TODO": "Top-level rule option on Blackfur Veterans; loc only has bloodfurPraetorian (singular), unsure it is the same entry",
+        "id": "bloodfurPraetoriansRule",
+        "names": [
+            "Bloodfur Praetorian",
+            "Prétorien",
+            "Pretoriano Pieldesangre"
+        ],
+        "type": "Unit Option",
+        "army": "VS"
+    },
+    {
+        "id": "bloodpoxBlades",
+        "names": [
+            "Bloodpox Blades",
+            "Lames de contagion",
+            "Cuchillas de Viruela Sangrienta"
+        ],
+        "type": "Melee Weapons",
+        "army": "VS"
+    },
+    {
+        "id": "plagueFlail",
+        "names": [
+            "Plague Flail",
+            "Fléau de la Peste",
+            "Flagelo de Plaga"
+        ],
+        "type": "Melee Weapons",
+        "army": "VS"
+    },
+    {
+        "id": "whisperingBell",
+        "names": [
+            "Whispering Bell",
+            "Glas des murmures",
+            "Campana Susurrante"
+        ],
+        "type": "Unit Option",
+        "army": "VS"
+    },
+    {
+        "id": "pestilentPulpit",
+        "names": [
+            "Pestilent Pulpit",
+            "Chaire pourrie",
+            "Púlpito Pestilente"
+        ],
+        "type": "Unit Option",
+        "army": "VS"
+    },
+    {
+        "id": "caelysianPantheonOption",
+        "names": [
+            "Caelysian Pantheon"
+        ],
+        "type": "Unit Option",
+        "army": "VS"
+    },
+    {
+        "id": "cultOfErrahmanOption",
+        "names": [
+            "Cult of Errahman"
+        ],
+        "type": "Unit Option",
+        "army": "VS"
+    },
+    {
+        "id": "tunnelDigger",
+        "names": [
+            "Tunnel Digger",
+            "Excavateur",
+            "Excavador de Túnel"
+        ],
+        "type": "Unit Option",
+        "army": "VS"
+    },
+    {
+        "id": "trophyRack",
+        "names": [
+            "Trophy Rack",
+            "Porte-trophées",
+            "Trofeos de Guerra"
+        ],
+        "type": "Unit Option",
+        "army": "WDG"
+    },
+    {
+        "id": "wings",
+        "names": [
+            "Wings",
+            "Ailes",
+            "Ali",
+            "Alas"
+        ],
+        "type": "Unit Option",
+        "army": "WDG"
+    },
+    {
+        "id": "spikedShield",
+        "names": [
+            "Spiked Shield",
+            "Bouclier à pointes",
+            "Escudo de Púas"
+        ],
+        "type": "Melee Weapons",
+        "army": "WDG"
+    },
+    {
+        "id": "damnation",
+        "names": [
+            "Damnation",
+            "Condenación"
+        ],
+        "type": "Unit Option",
+        "army": "WDG"
+    },
+    {
+        "id": "monstrousFamiliar",
+        "names": [
+            "Monstrous Familiar",
+            "Familier monstrueux",
+            "Familiar Monstruoso"
+        ],
+        "type": "Unit Option",
+        "army": "WDG"
+    },
+    {
+        "id": "tribalWarspear",
+        "names": [
+            "Tribal Warspear",
+            "Lance de guerre tribale",
+            "Lanza de Guerra Tribal"
+        ],
+        "type": "Melee Weapons",
+        "army": "WDG"
+    },
+    {
+        "id": "additionalLimbs",
+        "names": [
+            "Additional Limbs",
+            "Membres supplémentaires",
+            "Extremidades Adicionales"
+        ],
+        "type": "Unit Option",
+        "army": "WDG"
+    }
 ]
